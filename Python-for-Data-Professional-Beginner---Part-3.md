@@ -1,9 +1,9 @@
-1. Pengantar Object Oriented Programming
+# 1. Pengantar Object Oriented Programming
 
-2. Classes & Objects
+# 2. Classes & Objects
 
-3. Encapsulation & Inheritance
+# 3. Encapsulation & Inheritance
 
-4. Polymorphism & Overloading
+# 4. Polymorphism & Overloading
 
-5. Mini Quiz
+# 5. Mini Quiz
