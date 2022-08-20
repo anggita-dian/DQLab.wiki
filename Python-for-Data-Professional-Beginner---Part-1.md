@@ -60,11 +60,23 @@ Setelah berhasil membuat program sederhana menggunakan Python, aku diminta Senja
 
 1. Statements: Instruksi yang diberikan secara baris per baris untuk dijalankan oleh mesin. Contoh: 
 
+`print("Belajar Python menyenangkan")`
+
+`print("Halo Dunia")`
+
+`print("Hello World!")`
+
 2. Variables: Lokasi penyimpanan yang dapat digunakan untuk menampung sebuah data atau informasi. Contoh: aku mempunyai variabel yang bernama bilangan1, bilangan2, dan kalimat1
+
+`bilangan1 = 5`
+
+`bilangan2 = 10`
 
 3. Literals: Simbol-simbol yang dapat kita gunakan untuk mengisi suatu variabel. Pada kode yang telah dicontohkan di atas, angka 5 dan 10 serta 'Belajar Bahasa Python' disebut sebagai literal.
 
 4. Operators: Simbol-simbol yang dapat digunakan untuk mengubah nilai dari satu variabel dengan melibatkan satu atau lebih variabel dan literal. Contoh: Tanda + merupakan salah satu contoh operator. Dengan menggunakan tanda +, aku berhasil menambahkan isi dari bilangan1 dan bilangan2!.
+
+`print(bilangan1 + bilangan2)`
 
 Adapun operator yang lain selain operator + adalah sebagai berikut.
 1. Operator - yang berfungsi sebagai operator pengurangan,
@@ -117,3 +129,134 @@ Aku menggunakan variabel harga_asli dengan nilai 20000 dan variabel potongan den
 
 `print(harga_final)`
 
+## Struktur Program Python - Part2
+Setelah mengerjakan tugas yang diberikan Senja, aku kembali lanjut belajar. Berikut adalah hal-hal baru yang aku pelajari mengenai Python:
+
+1. Reserved Words: Kumpulan kata-kata yang memiliki makna khusus dalam bahasa pemrograman Python. Kata False, return, dan for merupakan contoh dari reserved words. Catatan: Ternyata, aku tidak dapat mendeklarasikan variabel dengan menggunakan sebuah reserved word!
+2. Whitespace: Pada bahasa Python, spasi dan **tab **memiliki makna khusus untuk menandai serangkaian blok dalam kode Python. Hal ini akan dijelaskan secara lebih lanjut pada bagian struktur pemilihan dan struktur pengulangan pada bahasa Python.
+3. Comments: Comments merupakan sekumpulan teks yang dituliskan di dalam sebuah program yang tidak akan mempengaruhi hasil dari sebuah program. Walaupun tidak mempengaruhi hasil program, comments merupakan salah satu komponen yang penting dalam pengembangan program. Hal tersebut dikarenakan comments dapat diselipkan di antara sekumpulan statements yang telah dituliskan, untuk berkomunikasi dengan rekan programmer lainnya dalam satu tim.
+
+Terdapat dua jenis comments di dalam Python, yaitu:
+
+a. single line comment (comments dalam satu baris) seperti pada contoh berikut:
+
+![](https://user-images.githubusercontent.com/36031213/162882211-1fc882d2-b2c9-49d0-9425-0579209bc455.png)
+
+b. multi line comment (comments dalam beberapa baris) yang dapat dituliskan seperti pada contoh berikut:
+
+![](https://user-images.githubusercontent.com/36031213/162882242-78d1cb49-99ac-4a9c-be4b-7ec3f598459e.png)
+
+## Quiz
+Dari pilihan-pilihan di bawah ini, manakah yang bukan merupakan struktur dari sebuah program Python:
+Reserved Words
+Whitespace
+Variables
+Operators
+**Pointers**
+
+## Quiz
+Dalam bahasa pemrograman Python, … berfungsi untuk memberikan nilai dari sebuah variabel.
+Whitespace
+Operators
+**Literals**
+Pointers
+Assignment
+
+
+# 2. Python Variables & Data Types
+## Python Variabel
+Setelah mengetahui konsep sederhana dari sebuah variabel, aku diminta mencoba mendeklarasikan beberapa variabel dalam bentuk teks ataupun bilangan dan melakukan operasi yang melibatkan sekumpulan variabel.
+
+Pada bagian ini, aku akan mengkaji variabel dan tipe data secara lebih detail. Pada pertemuan sebelumnya aku berhasil mendeklarasikan variabel dengan menggunakan ekspresi seperti:
+
+![](https://user-images.githubusercontent.com/36031213/162882939-7bb17375-7842-4dfa-ac57-a8c2af824578.png)
+
+Tips: Dalam mendeklarasikan sebuah variabel, berilah nama yang mewakili isi dari variabel tersebut. Sebagai contoh :
+
+![](https://user-images.githubusercontent.com/36031213/162882993-10c650be-d0e0-4e1c-9c51-9774430b873b.png)
+
+## Aturan Penamaan Python Variabel
+Penamaan suatu variabel pada python dapat dikatakan valid selama memenuhi aturan-aturan berikut:
+
+1. Nama dari sebuah variabel harus dimulai dengan huruf (a-z, A-Z) atau karakter garis bawah underscore (_) dan tidak dapat dimulai dengan angka (0-9).
+2. Variabel hanya boleh mengandung karakter alfabet, bilangan dan underscore (a-z, A-Z, 0-9, _)
+3. Variabel bersifat case-sensitive yang mengartikan bahwa variabel TINGGI, tinggi, dan Tinggi merujuk pada tiga variabel berbeda.
+
+Selain dapat mendeklarasikan nilai dari suatu variabel secara baris per baris, aku juga dapat mendeklarasikan beberapa variabel dalam satu baris dengan menggunakan ekspresi seperti:
+
+![](https://user-images.githubusercontent.com/36031213/162883310-400e8848-644b-4280-9eab-acb29f6db177.png)
+
+## Quiz
+Temukan satu contoh pendeklarasian variabel yang tidak valid dari lima pilihan berikut. 
+* x = 10
+* x, y, z = True, 1, 4.0
+* x, y, z = 3, 3.0, True
+* **2x = 80**
+* x, y, z = False, True, True
+
+## Quiz
+Temukan salah satu nama variabel yang tidak valid dari lima pilihan berikut :
+* _TinggiBadan
+* 1unit
+* tinggi_badan
+* tinggi__badan
+* **Tinggi-badan**
+
+## Tipe Data Dasar : Null, Boolean, Numeric dan Text
+1. Null Type: Tipe data null dalam Python digunakan untuk menyimpan nilai kosong atau tidak ada yang dinyatakan dengan None.
+2. Boolean Type: Tipe data boolean atau bool digunakan untuk menyimpan nilai kebenaran (True, False) dari suatu ekspresi logika.
+3. Numeric Type: Tipe data yang digunakan untuk menyimpan data berupa angka. Terdapat dua macam tipe data numeric, yaitu int untuk menyimpan bilangan bulat (e.g.: 0, 1, 2, 404, -500, -1000) dan float untuk menyimpan bilangan riil (e.g.: 0.5, 1.01, 2.05, 4.04)
+4. Text Type: Pada Python, tipe data string (str) digunakan untuk menyimpan data teks. Tipe data string dimulai dengan tanda kutip (baik kutip satu/ dua) dan diakhir dengan tanda kutip. Contoh: "Teks", "Contoh teks menggunakan Python", dan 'Teks pada Python'
+
+## Quiz
+… merupakan sebuah tipe data yang hanya berisikan dua nilai kebenaran. 
+* Numeric
+* Float
+* Integer
+* **Boolean**
+* Text
+
+## Quiz
+Tipe data … merupakan tipe data yang dapat digunakan untuk menampung bilangan berkoma atau bilangan riil. 
+* **Float**
+* Integer
+* Boolean
+* Text
+* String
+
+## Sequence Type - Part 1
+Tipe data ini digunakan untuk menampung sekumpulan data secara terorganisir. Bentuk dari tipe data sequence ini adalah List dan Tuple. Pada part 1 ini, aku akan mempelajari tipe data list terlebih dahulu.
+
+Tipe data list diawali dengan tanda kurung siku buka ( [ ), memisahkan setiap elemen di dalamnya dengan tanda koma ( , ) dan ditutup dengan kurung siku tutup ( ] ). Sebagai contoh:
+
+![](https://user-images.githubusercontent.com/36031213/162884198-01281a99-90ec-42d8-bfcc-dbfcf2658509.png)
+
+Setiap elemen dari list memiliki indeks yang dimulai dari angka 0 dan terus bertambah satu nilainya hingga elemen terakhir dari list. Sebagai contoh:
+
+![](https://user-images.githubusercontent.com/36031213/162884265-621b2b86-f599-4c29-a6d1-74022d220049.png)
+
+Tipe data list bersifat mutable yang berarti setiap elemen di dalam list dapat dirubah nilainya setelah proses pendeklarasian list. Sebagai contoh:
+
+![](https://user-images.githubusercontent.com/36031213/162884314-51470ea7-427e-4b2a-928e-24fccbf77fc6.png)
+
+### Tugas:
+Aku diberikan tugas untuk menerapkan variasi tipe data list dengan mengikuti petunjuk yang diberikan Senja. Berikut petunjuknya:
+
+* Petunjuk 1: Input data 1, 'dua', 3, 4.0, 5 ke dalam contoh_list
+* Petunjuk 2: Ambil Elemen pertama dari contoh_list untuk menampilkan output 1 menggunakan print statement
+* Petunjuk 3: Ambil Elemen ke empat dari contoh_list untuk menampilkan output 4.0 menggunakan print statement
+* Petunjuk 4: Input data 1, 'dua', 3, 4.0, 5 ke dalam contoh_list
+* Petunjuk 5: Rubah Elemen keempat dalam contoh_list menjadi 'empat'
+* Petunjuk 6: Tampilkan output elemen keempat yang telah dirubah tersebut menggunakan print statement
+
+`contoh_list = [1, 'dua', 3, 4.0, 5]`
+
+`print(contoh_list[0])`
+
+`print(contoh_list[3])`
+
+`contoh_list = [1, 'dua', 3, 4.0, 5]`
+
+`contoh_list[3] = 'empat'`
+
+`print(contoh_list[3])`
