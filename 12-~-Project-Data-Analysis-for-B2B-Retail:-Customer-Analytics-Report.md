@@ -116,6 +116,7 @@ Problem ini merupakan kelanjutan dari problem sebelumnya yaitu dari sejumlah cus
 
 ![DQ-12-04-02](https://user-images.githubusercontent.com/111625355/185753417-fd1fb9f6-8baf-474e-880c-ac7c73cd4fb0.png)
 
+[Code: DQ-12-04-02](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-12-04-02)
 
 ## Category produk apa saja yang paling banyak di-order oleh customers di Quarter-2?
 Untuk mengetahui kategori produk yang paling banyak dibeli, maka dapat dilakukan dengan menghitung total order dan jumlah penjualan dari setiap kategori produk.
@@ -132,6 +133,8 @@ Hasilnya sebagai berikut :
 
 ![DQ-12-04-03](https://user-images.githubusercontent.com/111625355/185753605-94efc93c-f4f7-4624-b403-4c93c0435b4c.png)
 
+[Code: DQ-12-04-02](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-12-04-03)
+
 ## Seberapa banyak customers yang tetap aktif bertransaksi setelah transaksi pertamanya?
 Mengetahui seberapa banyak customers yang tetap aktif menunjukkan apakah xyz.com tetap digemari oleh customers untuk memesan kebutuhan bisnis mereka. Hal ini juga dapat menjadi dasar bagi tim product dan business untuk pengembangan product dan business kedepannya. Adapun metrik yang digunakan disebut retention cohort. Untuk project ini, kita akan menghitung retention dengan query SQL sederhana, sedangkan cara lain yaitu JOIN dan SELF JOIN akan dibahas dimateri selanjutnya :
 
@@ -146,6 +149,7 @@ Hasilnya sebagai berikut :
 
 ![DQ-12-04-04](https://user-images.githubusercontent.com/111625355/185753995-689215aa-da2d-41f5-abae-a30f6ec9617a.png)
 
+[Code: DQ-12-04-04](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-12-04-04)
 
 # 5. Penutup
 
