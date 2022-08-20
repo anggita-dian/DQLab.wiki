@@ -52,6 +52,7 @@ Keren! Aku baru tahu kalau Python memiliki fungsi print() yang berguna untuk men
 Sekarang aku diberikan tugas dari Senja untuk menampilkan kalimat “Halo Dunia” dan “Riset Bahasa Python” menggunakan fungsi print().
 
 `print("Halo Dunia")`
+
 `print("Riset Bahasa Python")`
 
 ## Struktur Program Python - Part1
@@ -74,21 +75,32 @@ Adapun operator yang lain selain operator + adalah sebagai berikut.
 Aku diminta untuk mencoba mempraktekkan tutorial yang diajarkan untuk memahami struktur bahasa pemrograman Python. Ketik Syntax berikut pada Live Code Editor:
 
 `# Statement`
+
 `print("Belajar Python menyenangkan")`
+
 `print("Halo Dunia")`
+
 `print("Hello World!")`
+
 `# Variables & Literals`
+
 `bilangan1 = 5`
+
 `bilangan2 = 10`
+
 `kalimat1 = "Belajar Bahasa Python"`
+
 `# Operators`
+
 `print(bilangan1 + bilangan2)`
 
 ## Tugas Peraktek
 Tantangan belum berakhir. Aku diminta untuk membuat program pengurangan sederhana dengan Python. Deklarasi variable bilangan1 dengan 20, dan bilangan2 dengan 10 dan tampilkan hasil pengurangan bilangan1 & bilangan 2
 
 `bilangan1 = 20`
+
 `bilangan2 = 10`
+
 `print(bilangan1 - bilangan2)`
 
 ## Tugas Peraktek
@@ -96,8 +108,12 @@ Aku diminta menghitung harga_setelah_potongan dan harga_final. harga_final diper
 Aku menggunakan variabel harga_asli dengan nilai 20000 dan variabel potongan dengan nilai 2000.
 
 `harga_asli = 20000`
+
 `potongan = 2000`
+
 `harga_setelah_potongan = harga_asli - potongan`
+
 `harga_final = harga_setelah_potongan *1.1`
+
 `print(harga_final)`
 
