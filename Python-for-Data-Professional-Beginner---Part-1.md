@@ -148,19 +148,19 @@ b. multi line comment (comments dalam beberapa baris) yang dapat dituliskan sepe
 
 ## Quiz
 Dari pilihan-pilihan di bawah ini, manakah yang bukan merupakan struktur dari sebuah program Python:
-Reserved Words
-Whitespace
-Variables
-Operators
-**Pointers**
+* Reserved Words
+* Whitespace
+* Variables
+* Operators
+* **Pointers**
 
 ## Quiz
 Dalam bahasa pemrograman Python, … berfungsi untuk memberikan nilai dari sebuah variabel.
-Whitespace
-Operators
-**Literals**
-Pointers
-Assignment
+* Whitespace
+* Operators
+* **Literals**
+* Pointers
+* Assignment
 
 
 # 2. Python Variables & Data Types
@@ -260,3 +260,97 @@ Aku diberikan tugas untuk menerapkan variasi tipe data list dengan mengikuti pet
 `contoh_list[3] = 'empat'`
 
 `print(contoh_list[3])`
+
+## Sequence Type - Part 2
+Setelah mempelajari tipe data list, aku mempelajari tipe data tuple. Tipe data tuple juga berfungsi untuk menampung sekumpulan data. Tipe data ini diawali dengan tanda kurung buka ( ( ), memisahkan setiap elemen di dalamnya dengan tanda koma ( , ) dan ditutup dengan tanda kurung tutup ( ) ). Sebagai contoh:
+
+![](https://user-images.githubusercontent.com/36031213/162884916-ff10d346-3bda-4456-88ac-56dcef1fec29.png)
+
+Aturan indeks dan cara mengakses elemen pada sebuah tuple serupa dengan list. Sebagai contoh:
+
+![](https://user-images.githubusercontent.com/36031213/162884954-765baefe-dea1-4190-a1ae-0df426377662.png)
+
+Berbeda dengan tipe data list, tipe data tuple bersifat immutable yang berarti elemen pada tipe data tuple tidak dapat diubah setelah proses pendeklarasiannya.
+
+Pada saat aku mengubah elemen pada tuple seperti pada kode berikut,
+![](https://user-images.githubusercontent.com/36031213/162885051-58d0f8a9-552d-4cd5-9358-79bd3f0b98a8.png)
+
+akan menghasilkan error di console, yaitu TypeError
+
+![](https://user-images.githubusercontent.com/36031213/162885124-9ed708dc-eda6-4ac6-a43b-c9f555d219fe.png)
+
+### Tugas:
+Sekarang aku diberikan tugas untuk menerapkan variasi tipe data tuple dengan mengikuti petunjuk yang diberikan Senja:
+
+* Petunjuk 1: Input data Januari sampai dengan April ke dalam contoh_tuple
+* Petunjuk 2: Ambil Elemen pertama dari contoh_tuple untuk menampilkan output 1 menggunakan print statement
+* Petunjuk 3: Input kembali data Januari sampai dengan April ke dalam contoh_tuple
+* Petunjuk 4: Rubah Elemen pertama dalam contoh_tuple menjadi 'Desember'
+
+`contoh_tuple = ('Januari','Februari','Maret','April')`
+
+`print(contoh_tuple[0])`
+
+`contoh_tuple = ('Januari','Februari','Maret','April')`
+
+`contoh_tuple[0] = 'Desember'`
+
+![](https://user-images.githubusercontent.com/36031213/162885454-c9a340da-c272-4fd6-b3ac-3180ebda5d3d.png)
+
+## Set Type
+Serupa dengan tipe data sequence, tipe data set digunakan untuk menampung sekumpulan data dengan tipe lainnya. Terdapat dua jenis dari tipe data set yaitu, set dan frozenset.
+
+Tipe data set diawali dengan tanda kurung buka kurawal ( { ), memisahkan setiap elemen di dalamnya dengan tanda koma ( , ) dan ditutup dengan tanda kurung tutup ( } ). Namun berbeda dengan tipe data sequence, seperti list, tipe data objek tidak mengizinkan adanya elemen dengan nilai yang sama dan tidak memperdulikan urutan dari elemen. Sebagai contoh:
+
+![](https://user-images.githubusercontent.com/36031213/162885634-3237b74f-2786-4116-bc4e-3278706a85ce.png)
+
+Akan menghasilkan output:
+
+![](https://user-images.githubusercontent.com/36031213/162885691-6c31124e-b667-4cf0-9b30-fbc4b4f748bd.png)
+
+sedangkan pada tipe data set:
+
+![](https://user-images.githubusercontent.com/36031213/162885747-311f3838-1b40-4b15-93c7-a3fec015374b.png)
+
+Akan menghasilkan output :
+
+![](https://user-images.githubusercontent.com/36031213/162885798-c0dcbcc0-b01e-457a-9c92-300b75f4383c.png)
+
+Dari kedua contoh output pada program, dapat terlihat:
+
+1. Berbeda dengan tipe data set, tipe data list memperdulikan urutan dari setiap elemen saat list dideklarasikan.
+2. Berbeda dengan list yang mengizinkan adanya duplikasi elemen, tipe data set tidak mengizinkan adanya elemen dengan nilai yang sama di dalamnya.
+
+Keunikan dari kedua tipe data ini tentunya menjadi pengetahuan yang berguna. Dan aku akan mempelajarinya kembali pada bagian struktur kontrol pengulangan!
+
+Bagaimana dengan tipe data frozenset? Tipe data frozenset sebenarnya hanya merupakan set yang bersifat immutable, yang artinya setiap elemen di dalam frozenset tidak dapat diubah setelah proses deklarasinya. Untuk membuat tipe data frozenset, aku dapat merujuk potongan kode di bawah ini:
+
+![](https://user-images.githubusercontent.com/36031213/162886435-8724b49d-3617-42fc-931b-a9101b850f99.png)
+
+### Tugas:
+Sekarang aku diberikan tugas untuk menerapkan variasi set dan frozenset oleh Senja:
+
+* Tugas 1:Input data Dewi, Budi, Cici, Linda, Cici kedalam tipe data list dan tampilkan hasilnya
+* Tugas 2: Input data Dewi, Budi, Cici, Linda, Cici kedalam tipe data set dan tampilkan hasilnya
+* Tugas 3: Input data Dewi, Budi, Cici, Linda, Cici kedalam tipe data frozenset dan tampilkan hasilnya
+
+`contoh_list = ['Dewi','Budi','Cici','Linda','Cici']`
+
+`print(contoh_list)`
+
+`contoh_set = {'Dewi','Budi','Cici','Linda','Cici'}`
+
+`print(contoh_set)`
+
+`contoh_frozen_set = ({'Dewi','Budi','Cici','Linda','Cici'})`
+
+`print(contoh_frozen_set)`
+
+![](https://user-images.githubusercontent.com/36031213/162886548-92e6fa64-3e95-4203-ba58-5dbe1d807add.png)
+
+## Mapping Type
+Tipe data mapping dapat digunakan untuk memetakan sebuah nilai ke nilai lainnya. Dalam Python, tipe data mapping disebut dengan istilah dictionary. Tipe data dictionary dapat dideklarasikan dengan diawali oleh tanda kurung buka kurawal ( { ), memisahkan setiap elemen di dalamnya dengan tanda koma ( , ) dan ditutup dengan tanda kurung tutup ( } ). Setiap elemen pada tipe data _dictionary_dideklarasikan dengan format:
+
+`"kunci" : "nilai"`
+
+Hal inilah yang membedakan tipe data mapping dengan tipe data set. Untuk lebih memperjelas tipe data mapping, aku mempelajari potongan kode berikut:
