@@ -379,6 +379,254 @@ Menggunakan tipe data mapping, aku diminta Senja untuk menampilkan nama & pekerj
 ![](https://user-images.githubusercontent.com/36031213/162887062-1c4f8314-22ae-4643-aff3-9ba43050094a.png)
 
 
+## Tugas Praktek
+Ternyata seru juga! Aku jadi berniat mengembangkan program kalkulator potongan harga ini untuk beberapa barang sekaligus agar lebih fungsional. Kalau begitu, aku perlu rapikan dulu informasi setiap barang di tabel ini.
+
+“Lalu, aku tinggal merepresentasikan semuanya ke tipe data dictionary, dengan begitu akan lebih mudah mengolahnya,” gumamku. Aku pun mulai mendeklarasikan variabel sepatu, baju, dan celana untuk menampung informasi barang ke dalam live code editor.
+
+![](https://user-images.githubusercontent.com/36031213/162887205-389df658-cb6e-420d-8401-71f7a6faf318.png)
+
+> `sepatu = {"nama": "Sepatu Niko", "harga": 150000, "diskon": 30000 }`
+> 
+> `baju = {"nama": "Baju Unikloh", "harga": 80000, "diskon": 8000 }`
+> 
+> `celana = {"nama": "Celana Lepis", "harga": 200000, "diskon": 60000 }`
+
+![](https://user-images.githubusercontent.com/36031213/162887244-1838c2fb-618d-48a3-ac8e-32c1baee1f1c.png)
+
+## Tugas Praktek
+Setelah berhasil merepresentasikan setiap barang ke dalam tipe data dictionary dengan variabel nama, harga, dan diskon, langkahku selanjutnya adalah: mendeklarasikan list dengan nama _daftar_belanja _yang berisi data sepatu, baju, dan celana.
+
+> `sepatu = {"nama": "Sepatu Niko", "harga": 150000, "diskon": 30000} `
+
+> `baju = {"nama": "Baju Unikloh", "harga": 80000, "diskon": 8000} `
+
+> `celana = {"nama": "Celana Lepis", "harga": 200000, "diskon": 60000} `
+
+> `daftar_belanja = [sepatu, baju, celana]`
+
+![](https://user-images.githubusercontent.com/36031213/162887402-c4a4a2cc-1d3c-4e25-8a3b-ea30461f6c84.png)
+
+## Tugas Praktek
+Dengan data yang aku miliki, aku bisa menghitung total harga jual dengan potongan harga beserta pajak sebesar 10% dari nilai jual. Untungnya Senja memberikan beberapa tips untuk menyelesaikan tugas ini:
+
+Tips 1. # Data yang dinyatakan ke dalam dictionary
+Tips 2. # Hitung harga masing-masing data setelah dikurangi diskon
+Tips 3. # Hitung harga total
+Tips 4. # Hitung harga kena pajak
+Tips 5. # Cetak total_harga + total_pajak
+
+![](https://user-images.githubusercontent.com/36031213/162887522-8457edd3-b7fd-4b62-8a5d-4916ef47bc19.png)
+
+[DQ-01-02-01](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-01-02-01)
+
+
+# 3. Python Operators
+## Pendahuluan
+Setelah aku berhasil mempelajari detail terkait dengan variables dan data type, sekarang aku akan mempelajari operator-operator yang tersedia di dalam Python. Di dalam Python, operator terbagi ke dalam 6 kelompok:
+1. Arithmetic operators
+2. Assignment operators
+3. Comparison operators
+4. Logical operators
+5. Identity operators
+6. Membership operators
+
+## Aritmatic Operator
+Operator arithmetic digunakan pada tipe data numerik, untuk melakukan operasi matematika sederhana yang terdiri atas:
+
+![](https://user-images.githubusercontent.com/36031213/162888226-bdec70e1-4532-4ea2-b657-61f74b565d5b.png)
+
+
+## Assignment Operator
+Operator assignment digunakan untuk mendeklarasikan nilai secara langsung ke suatu variabel.
+
+![](https://user-images.githubusercontent.com/36031213/162888311-1674ec62-95e6-4745-924b-0df59a6b28a4.png)
+
+## Quiz
+Berdasarkan kode berikut:
+> bil1 = 5
+> bil2 = bil1 // 2
+> print(bil2)
+Jika dijalankan berapakah hasilnya?
+* 1
+* 1.5
+* **2**
+* 2.5
+* 3
+
+## Quiz
+Berdasarkan kode berikut:
+> bil1 = 5
+> bil2 = bil1 % 2
+> bil1 *= bil2
+> print(bil1)
+Jika dijalankan berapakah hasilnya?
+* 0
+* 1
+* **5**
+* 10
+* 50
+
+## Comparison Operator
+Operator comparison dapat digunakan untuk membandingkan dua buah nilai, berikut merupakan contoh-contoh operator komparasi.
+
+![](https://user-images.githubusercontent.com/36031213/162888651-0080051e-8c15-4e00-9ce1-f7bee1053ec0.png)
+
+## Logical Operator
+Operator logical digunakan untuk menggabungkan beberapa nilai kebenaran atas suatu statemen logika.
+
+![](https://user-images.githubusercontent.com/36031213/162888746-46854f56-fe88-449f-9509-13ed821c18e8.png)
+
+
+## Quiz
+Lengkapilah program Python berikut agar menghasilkan output True:
+> bil1 = 5
+> bil2 = ___
+> print(bil2 > bil1 and bil2 < 15)
+* 0
+* 1
+* **5**
+* 10
+* 50
+
+
+## Quiz
+Lengkapilah program Python berikut agar menghasilkan output False:
+> bil1 = 5
+> bil2 = bil1 // 2
+> hasil = ___ 
+> print(hasil)
+* bil1 == 1 or bil1 > bil2
+* bil1 >= 5 and bil2 == 2
+* bil1 != 5 or bil2 != 5
+* **bil1 <= bil2 or bil1 == 2**
+* bil1 == bil2 or bil2 == 2
+
+
+## Identity Operator
+Operator identitas dapat digunakan untuk membandingkan identitas dari dua buah variabel.
+
+![](https://user-images.githubusercontent.com/36031213/162889033-f5e5a3bd-8d4d-4704-bcd7-945f513092b2.png)
+
+Pada umumnya, operator identitas sering digunakan bersamaan dengan fungsi type(), yang mana fungsi type() akan menerima sebuah objek dan mengembalikan tipe data dari objek tersebut. Di bawah ini adalah contoh penggunaan operator identitas dan fungsi type().
+
+Nah, aku coba mempraktekkan contoh tutorial yang diberikan Senja pada live code editor.
+
+![](https://user-images.githubusercontent.com/36031213/162889124-a59da17e-8252-4378-bf87-cca5dc70d3e0.png) akan menampilkan pesan True.
+
+Setelah line di bawah ini selesai dieksekusi, Python akan secara otomatis mengubah tipe data dari x menjadi float
+
+![](https://user-images.githubusercontent.com/36031213/162889255-231a39cc-d5be-4690-891e-86b0e9c8476b.png)
+![](https://user-images.githubusercontent.com/36031213/162889309-cb6874b4-0ed4-4217-940b-d390de3a13a9.png)
+
+## Membership Operator
+Operator keanggotaan (membership) dapat digunakan untuk memeriksa anggota dari sebuah tipe data sequence/set. Operator keanggotaan meliputi:
+
+![](https://user-images.githubusercontent.com/36031213/162889470-1c48a164-e0f9-41cf-a1dd-2781352e8b47.png)
+
+## Nilai Prioritas Operator dalam Python - Part 1
+Setelah mempelajari berbagai operator dalam bahasa pemrograman Python, tentunya aku juga ingin bisa menuliskan operasi-operasi variabel yang bersifat ekspresif dan ringkas.
+
+Sebagai contoh, untuk menuliskan sebuah program menghitung diskon dan pajak pembelian berdasarkan ilmu yang telah aku pelajari, aku dapat menuliskannya dengan potongan kode berikut:
+
+![](https://user-images.githubusercontent.com/36031213/162889599-82cf61c7-980d-4e28-b54f-26d6b0a7e4f1.png)
+
+cara lebih mudah dengan menjelaskan presedensi (urutan eksekusi) dari operator. atau dapat menuliskannya ke dalam jumlah baris yang lebih sedikit seperti pada potongan kode berikut
+
+![](https://user-images.githubusercontent.com/36031213/162889652-86923a8f-6726-490e-9681-c077a121290e.png)
+
+### Tugas:
+Hitung lah harga yang harus dibayarkan menggunakan barang senilai 150,000, dengan diskon 30% dan pajak 10%, menggunakan cara yang aku gunakan awal dan cara lebih singkat.
+
+![](https://user-images.githubusercontent.com/36031213/162889927-2f5a7033-523c-4fe3-8f09-40e10aade8e4.png)
+
+[DQ-01-03-01](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-01-03-01)
+
+## Nilai Prioritas Operator dalam Python - Part 2
+Dalam bahasa pemrograman Python, tabel berikut mencakup nilai prioritas dan arah pengerjaan dari setiap operator.
+
+![](https://user-images.githubusercontent.com/36031213/162890187-1dc464a2-1a4b-49c6-ad0d-e56ef2c3c384.png)
+
+Dari tabel di atas, dapat terlihat bahwa tanda () memiliki nilai prioritas yang paling tinggi. Hal itu menandakan jika di dalam suatu statemen yang melibatkan beberapa operator secara sekaligus, setiap operasi yang berada di dalam tanda () akan dikerjakan terlebih dahulu. Kemudian, jika terdapat beberapa operasi dalam tanda (), tanda kurung yang berada di sebelah paling kiri akan dikerjakan terlebih dahulu dikarenakan arah pengerjaan dari tanda () adalah dari kiri ke kanan.
+
+Sebagai contoh, pada proses deklarasi variabel nilai di bawah ini.
+
+![](https://user-images.githubusercontent.com/36031213/162890316-4ccb3635-7409-477f-b8cd-70ceb18b8df3.png)
+
+Dari contoh di atas, meskipun operator perkalian (*) memiliki nilai prioritas yang lebih tinggi dari operator pengurangan (-), tanda () akan membuat Python mengerjakan bagian pengurangan terlebih dahulu, sebelum akhirnya mengalikan hasil pengurangan dengan bilangan 100.
+
+![](https://user-images.githubusercontent.com/36031213/162890357-b6c6f26c-8ff8-4a5c-a0cd-1b63a3dae97d.png)
+
+## Quiz
+Untuk kode di bawah ini, Python akan menampilkan pesan:
+> bilangan = (5 % 3 ** 2) + (3 + 2 * 2) * (4 - 2) 
+> print(bilangan)
+JAWABAN
+* 28
+* 26
+* **19**
+* 30
+* 24
+
+## Tugas Praktek
+Kenapa tidak terpikirkan olehku, ya? Harusnya aku tidak perlu mendeklarasikan variabel total_pajak dan aku bisa langsung menampung hasil perhitungan akhir saat mendeklarasikan variabel total_harga. Jadi, kodeku akan berjalan jika aku menambahkan setiap harga barang yang telah dipotong diskon sebelum menghitung pajak.
+
+![](https://user-images.githubusercontent.com/36031213/162890660-c2d15331-7d8c-4991-9b49-f1d3741e8bec.png)
+
+Tugas:
+Dengan cara yang diajarkan Senja, aku akan membuat potongan kode diatas menjadi lebih simpel. Jangan lupa ada pajak 10%.
+
+![](https://user-images.githubusercontent.com/36031213/162890764-0f9d4b53-438e-4347-ab8f-b4de5921d731.png)
+
+[DQ-01-03-02](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-01-03-02)
+
+# 4. Pythons Conditioning & Looping
+## Python Conditioning for Decision - Part 1
+Layaknya bahasa pemrograman lainnya, bahasa pemrograman Python menyediakan statemen desisi (decision statement) untuk berinteraksi dengan variabel bertipe boolean dan operator logika. Statemen desisi dalam Python dapat dituliskan dengan menggunakan format berikut:
+
+![](https://user-images.githubusercontent.com/36031213/162890912-a1eac7f7-09f9-4c4b-a1c0-00d6369d44a3.png)
+
+Dengan <conditions> berisikan operator yang mengembalikan nilai kebenaran; ataupun beberapa operator yang mengembalikan nilai kebenaran, yang digabungkan dengan operator logika. Melalui sebuah statemen desisi (if statement), <do_action_1> sampai dengan <do_action_n> akan dijalankan saat <conditions> bernilai True.
+
+Dalam menuliskan serangkaian aksi (<do_action_1>, ... , <do_action_n>) dalam sebuah statemen if, aku harus mengemas setiap aksi dalam sebuah blok dengan menambahkan indentasi (jorokan) dari pada aksi.
+
+Python Conditioning for Decision - Part 2
+Aku mempelajari kode yang diberikan Senja dan coba mempraktekkannya ke dalam live code editor:
+
+![](https://user-images.githubusercontent.com/36031213/162891193-fb5a3312-0c49-4a6d-9915-d4aeeb3234c3.png)
+Kemudian, untuk melengkapi sebuah statement if, aku bisa menambahkan satu ataupun lebih statemen desisi elif, untuk melakukan pengecekan kondisi lainnya, saat kondisi dalam statement if atau elif di atasnya tidak terpenuhi.
+
+### Tugas:
+Praktekkan kode berikut di live code editor pada baris setelah kode sebelumnya yang telah dibuat.
+
+![](https://user-images.githubusercontent.com/36031213/162891307-18d59879-f992-44a2-a9aa-853f812ec511.png)
+
+ps: Aku juga bisa mengubah nilai x sehingga lebih mudah memahami statemen desisi mana yang akan dieksekusi oleh potongan kode yang telah aku jalankan.
+
+![](https://user-images.githubusercontent.com/36031213/162891439-60c94657-2095-4bee-83ff-68762d44ab31.png)
+
+[DQ-07-04-02](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-07-04-02)
+
+## Python Conditioning for Decision - Part 3
+Dari yang aku pelajari pada bagian awal dari statemen desisi, operator desisi juga dapat digunakan dengan operator logika. Sebagai catatan tambahan, aku juga belajar bahwa aksi dalam sebuah desisi statemen dapat dituliskan desisi statemen tambahan (lainnya) yang dikenal dengan istilah nested if.
+
+### Tugas:
+Praktekkan potongan kode berikut dalam live code editor.
+
+
+Tugas Praktek
+menghitung tagihan pembayaran karena saat ini prosesnya masih manual.
+
+Tugas:
+“Aksara, kantor kita akan merilis penawaran baru terkait jasa pembuatan data warehouse. Bisa tolong kembangkan kalkulatormu untuk menghitung tagihan pembayaran? Soalnya selama ini kita masih manual,” jelas Senja sembari memberikan contoh nota tagihan kantor.
+
+Aku belum mengiyakan karena sedikit ragu. Mengingat sebelumnya aku sempat salah. Tapi dalam hati aku berkata, pasti bisa! Kali ini aku harus mampu membuat kalkulator lebih rumit.
+
+Solusi yang terlintas dalam bayanganku: Kalkulator ini harus dapat menghitung subtotal setiap jasa yang diambil dari kolom harga/ hari dan total hari dari setiap jasa. Ternyata Senja juga memikirkan hal yang sama dengan instruksinya yang sangat membantu.
 
 
 
+
+
+
+# 5. Mini Quiz
