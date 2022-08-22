@@ -115,6 +115,8 @@ Hasil rapat tadi mendorong divisiku untuk menampilkan plot grafik data agar lebi
 
 `print(monthly_amount)`
 
+[DQ-09-02-01](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-09-02-01)
+
 Dengan menekan tombol run diperoleh output di console sebagai berikut:
 
 ![image](https://user-images.githubusercontent.com/111625355/185820618-071510d0-57f5-4aec-b412-a8da183e5746.png)
@@ -130,6 +132,8 @@ Cara standar untuk menggunakan matplotlib yaitu dengan memanggil function plt.pl
 `plt.plot(monthly_amount['order_month'], monthly_amount['gmv'])`
 
 `plt.show()`
+
+[DQ-09-02-02](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-09-02-02)
 
 Jika berhasil dijalankan dengan menekan  diperoleh tampilan line chart-nya seperti berikut ini:
 
@@ -148,6 +152,7 @@ Misalnya dengan code seperti ini:
 
 `plt.show()`
  
+[DQ-09-02-03](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-09-02-03)
 
 Jika dijalankan dengan menekan  akan diperoleh grafik berupa:
 
@@ -158,7 +163,38 @@ Grafik yang dihasilkan pun serupa kan?
 Dengan begini, sudah bisa lihat GMV dari bulan ke bulan. Selesai deh line chart nya :)
 
 
+## Quiz
+Manakah function yang digunakan untuk menampilkan grafik yang dibuat?
+* **plt.show()**
+* plt.display()
+* plt.plot()
+* plt.scatter()
+
+
+## Kesimpulan
+Di tengah pengerjaanku, aku mendengar suara celetukan dari Senja. Tampaknya Andra sudah menyampaikan pada Senja kalau hari ini aku ‘dikembalikan’ padanya.
+
+"Sejauh ini lancar, Aksara?” tanya Senja melihatku yang masih asik menulis kode.
+“Iya, nyusun kode untuk bisa jadi grafik, seru juga, Nja. Aku ada bikin catatan sih supaya enggak lupa, mau lihat?” Aku menunjukkan catatan singkatku seputar dua cara untuk membuat plot menggunakan matplotlib:
+
+1. Kita dapat menggunakan fungsi plt.plot() dari library matplotlib.pyplot as plt
+1. atau dengan menggunakan fungsi .plot() langsung dari variabel dataframe, yaitu dataset pada kasus kita sebelumnya. 
+Dengan grafik yang sudah aku buat ini saja, sudah bisa melihat trend dan insight-nya. Untuk analisis cepat, grafik seperti ini terkadang sudah cukup.
+
+Tapi untuk presentasi ke atasan, tentu kita harus membuat grafik yang lebih ‘cantik’.
+Aku ingin memodifikasi komponen-komponen di grafik ini.
+
 # 3. Kustomisasi Grafik - Part 1
+
+## Anatomi dari Figure
+“Karena saya lihat kamu cukup antusias belajar visualisasi data, saya mau share insight baru, Aksara. Ini tentang kustomisasi grafik. Saya pikir ini akan membantumu mengerjakan grafik dari data hasil rapat tadi.”
+Aku menggeser bangku untuk mendekatkan diri ke sebelah Senja agar bisa mendengar lebih jelas.
+
+“Sebelum mulai kustomisasi, ada baiknya kita pahami dulu anatomi dari sebuah Figure di maplotlib. Bisa dilihat sesuai di gambar berikut,” jelas Senja sambil menampilkan layar berisi contoh gambar:
+
+
+
+
 
 # 4. Kustomisasi Grafik - Part 2
 
