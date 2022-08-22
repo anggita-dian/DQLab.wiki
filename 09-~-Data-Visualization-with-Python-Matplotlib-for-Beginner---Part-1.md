@@ -192,8 +192,96 @@ Aku menggeser bangku untuk mendekatkan diri ke sebelah Senja agar bisa mendengar
 
 “Sebelum mulai kustomisasi, ada baiknya kita pahami dulu anatomi dari sebuah Figure di maplotlib. Bisa dilihat sesuai di gambar berikut,” jelas Senja sambil menampilkan layar berisi contoh gambar:
 
+![DQ-09-03-01](https://user-images.githubusercontent.com/111625355/185826118-bc518297-8b00-4130-9038-cbc66b4c46b9.png)
+
+Ada beberapa istilah dan komponen di sebuah plot, nanti akan mempermudah mengingat function apa yang digunakan untuk memodifikasinya.
+* Figure adalah keseluruhan visualisasi yang kita plot dalam 1 kali menjalankan code.
+* Sedangkan satu plot (yang dibuat saat memanggil .plot() atau .scatter()) disebut Axes. Sebuah Figure bisa terdiri dari beberapa Axes. 
+* Setiap Axes biasanya memiliki sumbu-X (X-axis) dan sumbu-Y (Y-axis). Masing-masing sumbu memiliki komponen sebagai berikut:
+* Axis Label: Nama dari sumbu yang ditampilkan.
+* Tick: Penanda berupa titik/garis kecil yang berjajar di sumbu, sebagai referensi skala nilai.
+* Tick Label: Tulisan di tiap tick yang menyatakan nilainya.
+* Untuk isi grafiknya sendiri, bisa berupa line (untuk line plot), atau marker (untuk scatter plot), bisa juga bentuk lain seperti bar (untuk bar plot/histogram).
+* Aksesoris lain yang bisa ditambahkan, di antaranya Grid untuk mempermudah melihat tick yang sejajar, dan Text untuk memberikan informasi tambahan berbentuk teks di grafik.
+ 
+Memahami komponen-komponen di atas sudah cukup untuk melakukan berbagai visualisasi dengan matplotlib. Untuk anatomi yang lebih lengkap, bisa dilihat di link berikut: https://matplotlib.org/3.1.3/gallery/showcase/anatomy.html.
 
 
+## Mengubah Figure Size
+“Aku sudah cukup paham. Mari kita mulai kustomisasinya. Enaknya mulai dari mana dulu ya, Nja?”
+“Saya suka semangat kamu. Bagaimana kalau kita ubah ukuran grafiknya dulu? Soalnya kalau ukuran grafiknya yang diubah belakangan, biasanya banyak komponen lain yang berubah bentuknya,” saran Senja.
+
+Aku sudah bersiap mengetik kode ketika Senja menyela, “Jangan lupa untuk mengubah ukuran grafiknya.  Kamu coba dengan mengubah ukuran figure-nya, Aksara. Caranya, sebelum mulai membuat plot, kita tambahkan kode berikut sebelum melakukan plotting grafik.”
+
+`plt.figure(figsize=(15,5))`
+
+[DQ-09-03-01](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-09-03-01)
+
+Jika keseluruhan kode pada code editor dengan benar ditulis dan dieksekusi, maka diperoleh hasil berupa:
+
+![DQ-09-03-02](https://user-images.githubusercontent.com/111625355/185826790-25354ec0-7755-4316-92ea-1c215998ab20.png)
+
+Dalam contoh ini, ukuran Figure telah diubah agar memiliki panjang 15 inch, dan lebar 5 inch. Sehingga line chart-nya bisa memanjang ke kanan dan lebih mudah dilihat trend-nya.
+
+## Quiz
+Untuk mengubah ukuran figure diperlukan keyword argument?
+`plt.figure(____________=(15, 5))`
+* size
+* **figsize**
+* fig_size
+* enlarge
+
+
+## Menambahkan Title and Axis Labels
+“Kamu juga bisa menambahkan title dan axis labels, Aksara,” tambah Senja sembari menjelaskan bahasa kodenya.
+Beberapa hal yang lazim dimodifikasi pada sebuah grafik adalah judul (title) dan label di sumbu-x & sumbu-y (axis labels).
+
+Untuk menambahkannya, tinggal menambah plt.title, plt.xlabel, dan plt.ylabel di code sebelum plt.show(), misalnya seperti ini:
+
+`plt.title('Monthly GMV Year 2019')`
+
+`plt.xlabel('Order Month')`
+
+`plt.ylabel('Total GMV')`
+
+[DQ-09-03-02](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-09-03-02)
+
+Jika dengan benar dituliskan dan dieksekusi melalui  diperoleh output grafik seperti berikut:
+
+![DQ-09-03-03](https://user-images.githubusercontent.com/111625355/185827783-efb6cf35-21f9-413b-8345-e3aa2049d673.png)
+
+Sekarang terlihat bahwa chart ini sudah memiliki judul, dan label teks di kedua sumbunya.
+
+
+## Kustomisasi Title and Axis Labels
+“Itu kan untuk menambahkan, lalu bagaimana caranya untuk kustomisasi, Nja?” tanyaku antusias.
+“Kita bisa melakukan berbagai modifikasi dengan menambahkan parameter ke dalam function-nya. Begini yah, saya kasih contoh,” aku paling suka kalau Senja sudah mulai memberi contoh-contoh. Jadi semakin jelas dan mudah dimengerti.
+
+Misalnya, untuk judul/title, parameter yang bisa ditambahkan:
+* loc: digunakan untuk menentukan posisi title, misalnya ‘left’ untuk membuat rata kiri, ‘right’ untuk rata kanan, dan ‘center’ untuk meletakkannya di tengah. Jika tidak didefinisikan, maka default-nya title ada di tengah.
+* pad: digunakan untuk menambahkan jarak antara judul ke grafik (dalam satuan px), misalnya kita tidak ingin judulnya terlalu menempel dengan grafiknya, jadi kita beri jarak.
+* fontsize: digunakan untuk mengganti ukuran font/huruf (dalam satuan px).
+* color: digunakan untuk mengganti warna huruf judul. Kita bisa menggunakan warna dasar dengan kata seperti ‘blue’, ‘red’, ‘orange’, dsb. Bisa juga dengan hex string, misalnya '#42DDF5' untuk warna biru muda.
+
+Untuk xlabel dan ylabel, kita bisa mengganti fontsize dan color, tetapi tidak bisa mengganti loc. 
+
+Mari modifikasi judul, xlabel, dan ylabel dengan parameter-parameter di atas, misalnya seperti ini:
+
+`plt.title('Monthly GMV Year 2019', loc='center', pad=20, fontsize=20, color='blue')`
+
+`plt.xlabel('Order Month', fontsize=15)`
+
+`plt.ylabel('Total Amount', fontsize=15)`
+
+
+
+Jika dieksekusi kode yang telah selesai dituliskan pada code editor dengan , maka diperoleh output grafik berupa:
+
+
+
+ 
+
+Bisa dilihat bahwa judulnya sekarang menjadi lebih besar, agak berjarak ke atas, dan berwarna biru. Label di sumbu x maupun y juga menjadi lebih besar dari sebelumnya.
 
 
 # 4. Kustomisasi Grafik - Part 2
