@@ -100,6 +100,64 @@ maka akan muncul kolom baru bernama ‘new_column’ yang isinya adalah ...
 
 # 2. Plot Pertama dengan Matplotlib
 
+## Membuat Data Agregat
+Hasil rapat tadi mendorong divisiku untuk menampilkan plot grafik data agar lebih nyaman dilihat secara visual. Aku ingin mencoba untuk mengeksekusinya.
+
+“Aksara, seperti yang kamu dengar juga tadi, kita perlu menampilkan datanya dalam bentuk grafik,” ujar Andra seakan tahu isi hatiku.
+
+“Serahkan saja padaku, Ndra! Aku akan coba bikin plot grafiknya,” aku mengajukan diri.
+
+“Baik. Kamu bisa minta tolong Senja dulu untuk menjelaskan jika ada kendala, karena hari ini saya tidak sepenuhnya di kantor.”
+
+“Oke.” Dalam hati aku bersorak girang, sudah kangen sekali dengan Senja! Tapi sebelum itu, aku mencoba untuk mengerjakan sendiri dulu beberapa susunan kode grafiknya menggunakan matplotlib:
+
+`monthly_amount = dataset.groupby('order_month')['gmv'].sum().reset_index()`
+
+`print(monthly_amount)`
+
+Dengan menekan tombol run diperoleh output di console sebagai berikut:
+
+![image](https://user-images.githubusercontent.com/111625355/185820618-071510d0-57f5-4aec-b412-a8da183e5746.png)
+
+
+## Plot Pertama: Membuat Line Chart Trend Pertumbuhan GMV
+Selanjutnya mari menggunakan matplotlib. Untuk menggunakan matplotlib, bisa memanggil library-nya seperti ini:
+
+`import matplotlib.pyplot as plt`
+
+Cara standar untuk menggunakan matplotlib yaitu dengan memanggil function plt.plot lalu definisikan nilai di sumbu-x dan sumbu-y. Dalam hal ini, definisikan kolom order_month di sumbu-x (parameter pertama), dan kolom gmv di sumbu-y (parameter kedua). Setelah selesai mendefinisikan komponen chart-nya, lalu panggil plt.show() untuk menampilkan grafiknya.
+
+`plt.plot(monthly_amount['order_month'], monthly_amount['gmv'])`
+
+`plt.show()`
+
+Jika berhasil dijalankan dengan menekan  diperoleh tampilan line chart-nya seperti berikut ini:
+
+![DQ-09-01-07](https://user-images.githubusercontent.com/111625355/185822872-f6532f42-d589-4ee5-9c42-a6ff81b00053.png)
+
+
+## Cara Alternatif: Fungsi .plot() pada pandas Dataframe
+Dengan pendekatan lain, dimungkinkan juga melakukan visualisasi dengan matplotlib tanpa membuat variabel baru.
+
+Misalnya dengan code seperti ini:
+
+`import matplotlib.pyplot as plt`
+
+
+`dataset.groupby(['order_month'])['gmv'].sum().plot()`
+
+`plt.show()`
+ 
+
+Jika dijalankan dengan menekan  akan diperoleh grafik berupa:
+
+![DQ-09-01-08](https://user-images.githubusercontent.com/111625355/185823027-303231fd-543a-44e0-be34-65fcc48dce63.png)
+
+Grafik yang dihasilkan pun serupa kan?
+
+Dengan begini, sudah bisa lihat GMV dari bulan ke bulan. Selesai deh line chart nya :)
+
+
 # 3. Kustomisasi Grafik - Part 1
 
 # 4. Kustomisasi Grafik - Part 2
