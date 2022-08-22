@@ -353,15 +353,162 @@ Jika dijalankan dengan  akan menapilkan histogram berupa:
 
 Aku mengangguk. Aku harus menormalisasi ticks label di sumbu-x karena angka yang menunjukkan GMV bisa jadi terlalu panjang. Aku menunjukkanya pada Senja:
 
+![DQ-10-04-09](https://user-images.githubusercontent.com/111625355/185817420-2272878c-538b-43f9-b9c7-769a7eac25c9.png)
+
+[DQ-10-04-04](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-10-04-04)
 
 Jika dijalankan dengan  akan menghasilkan histogram:
 
+![DQ-10-04-10](https://user-images.githubusercontent.com/111625355/185817422-b2f6d0a7-af21-4ab1-82d2-5872fa034684.png)
 
 Ternyata ketiga variabel tersebut memiliki distribusi yang mirip, grafiknya condong ke kiri.
 
+## Quiz
+Berikut adalah perbedaan bar chart dan histogram, kecuali ...
+* Histogram hanya membutuhkan 1 variabel, sedangkan bar chart membutuhkan paling tidak 2 variabel
+* Bar chart dipanggil dengan function plot, sedangkan histogram dibuat dengan function hist
+* Bar chart digunakan untuk analisis komparasi, sedangkan histogram untuk analisis distribusi
+* **Bar chart punya sumbu-x dan sumbu-y, sedangkan histogram hanya punya salah satu**
 
+## Membuat Scatterplot
+“Aksara, ini udah bagus penyajiannya. Tapi apakah variabel tersebut bisa saling berkorelasi?” tanya Senja menyadarkanku. Aku pun segera melihatnya dengan scatterplot.
+
+Untuk membuat scatterplot, aku perlu menggunakan function plt.scatter dengan memasukkan variabel-variabel yang akan dibuat scatterplot.
+
+Contoh untuk melihat scatterplot quantity vs GMV:
+
+![DQ-10-04-11](https://user-images.githubusercontent.com/111625355/185817573-e94c7098-bafd-4a1a-a129-9a4926f8df75.png)
+
+[DQ-10-04-05](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-10-04-05)
+
+dengan output tampilan scatterplot:
+
+![DQ-10-04-12](https://user-images.githubusercontent.com/111625355/185817609-184e6287-8b93-4488-bf9f-8e0b52ed502e.png)
+
+Terlihat bahwa memang semakin besar quantity-nya, GMV cenderung semakin tinggi. Tapi masalahnya datanya banyak terkumpul di nilai-nilai kecil, sehingga tidak begitu terlihat detailnya di area situ.
+
+![DQ-10-04-13](https://user-images.githubusercontent.com/111625355/185817655-291f6ef2-3a19-4fb1-b747-14f4d730bb60.png)
+
+dengan output scatterplot:
+
+![DQ-10-04-14](https://user-images.githubusercontent.com/111625355/185817699-24650171-8ba0-4a3e-90c5-f1f88fdc4322.png)
+
+Di sini semakin jelas bahwa quantity dan GMV itu berkorelasi positif. Jadi jika suatu customer telah membeli dengan banyak quantity, maka kemungkinan GMV dari dia juga semakin besar.
+
+
+## Quiz
+Jika quantity dan GMV berkorelasi positif, maka ...
+* Semakin tinggi quantity-nya, maka GMV semakin kecil
+* **Ketika dibuat scatterplot, titik-titiknya membentuk pola ke kanan atas**
+* Data dengan quantity yang sama akan memiliki GMV yang sama
+* Quantity tidak memiliki pengaruh terhadap GMV
 
 
 # 5. Mini Project
 
+## Pendahuluan
+Aku telah selesai belajar bersama Senja mempelajari bagaimana membuat berbagai jenis visualisasi dengan matplotlib, diantaranya:
+1. membuat multi line-chart yang dapat digunakan untuk melihat komparasi dari GMV dari berbagai provinsi, dari bulan ke bulan.
+2. menghasilkan pie chart atau multi bar-chart untuk melihat komposisi GMV per kota.
+3. untuk melihat distribusi GMV atau quantity, kita bisa gunakan histogram.
+4. membuat scatterplot yang bisa memperlihatkan relasi antara quantity dan GMV.
+Oleh karena itu, saat aku ingin membuat suatu visualisasi dari data yang dimiliki, aku bisa memilih mana jenis yang paling tepat, serta sudah bisa membuatnya dengan matplotlib.
 
+"Sekarang ini untuk menguji pemahaman dan keterampilan kamu. Saya akan memberikanmu sebuah mini project yang harus kamu selesaikan dengan baik."
+"Oke Nja!"
+
+## Case 1: Menentukan brand top 5
+Lakukan analisis untuk top brands di bulan Desember 2019, di bawah ini adalah beberapa hal yang perlu dilakukan. Silakan ditambahkan dengan visualisasi-visualisasi lain yang kira-kira dapat memberikan insight tambahan.
+
+Case 1:
+Buat variabel baru (e.g. dataset_top5brand_dec) yang berisi data penjualan bulan Desember 2019, hanya untuk top 5 brand dengan quantity terjual terbanyak selama bulan Desember 2019. Sebutkan top 5 brands tersebut! Untuk visualisasi-visualisasi selanjutnya, hanya gunakan dataframe ini.
+
+[DQ-10-05-01](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-10-05-01)
+
+![image](https://user-images.githubusercontent.com/111625355/185817885-5bef9924-24d7-4d64-ae44-86645e664484.png)
+
+Case 2: Multi-line chart daily quantity untuk brand top 5
+Lakukan analisis untuk top brands di bulan Desember 2019, di bawah ini adalah beberapa hal yang perlu dilakukan. Silakan ditambahkan dengan visualisasi-visualisasi lain yang kira-kira dapat memberikan insight tambahan.
+ 
+
+## Case 2:
+Buat visualisasi multi-line chart untuk daily quantity terjualnya, breakdown per brand. Maka, akan terlihat 1 tanggal di mana ada salah satu brand yang mengalami lonjakan (quantity lebih tinggi dari tanggal-tanggal lain). Beri anotasi untuk titik lonjakan tersebut.
+
+[DQ-10-05-02](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-10-05-02)
+
+Jika berhasil dijalankan maka akan muncul multi-line chart seperti berikut ini:
+
+![DQ-10-05-01](https://user-images.githubusercontent.com/111625355/185818005-23fe7800-1973-4194-b053-80a4fa822dd7.png)
+
+## Case 3: Kuantitas penjualan brand top 5 selama Desember 2019
+Lakukan analisis untuk top brands di bulan Desember 2019, di bawah ini adalah beberapa hal yang perlu dilakukan. Silakan ditambahkan dengan visualisasi-visualisasi lain yang kira-kira dapat memberikan insight tambahan.
+
+Case 3:
+Cari tahu jumlah product untuk masing-masing brand yang laku selama bulan Desember 2019. Gunakan barchart untuk visualisasinya, urutkan dengan yang kiri adalah brand dengan product lebih banyak.
+
+[DQ-10-05-03](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-10-05-03)
+
+Jika berhasil dijalankan akan menghasilkan grafik seperti berikut ini:
+
+![DQ-10-05-02](https://user-images.githubusercontent.com/111625355/185818084-ecddc212-fabb-4ef9-9bb7-f9fccb0f9936.png)
+
+## Case 4: Penjulan produk diatas 100 dan dibawah 100 selama Desember 2019
+Lakukan analisis untuk top brands di bulan Desember 2019, di bawah ini adalah beberapa hal yang perlu dilakukan. Silakan ditambahkan dengan visualisasi-visualisasi lain yang kira-kira dapat memberikan insight tambahan.
+
+Case 4:
+Gunakan stacked chart, untuk breakdown barchart yang di Case 3, antara product yang terjual >= 100 dan < 100 di bulan Desember 2019. Apakah ada pola yang menarik?
+
+Case 3: Cari tahu jumlah product untuk masing-masing brand yang laku selama bulan Desember 2019. Gunakan barchart untuk visualisasinya, urutkan dengan yang kiri adalah brand dengan product lebih banyak.
+
+[DQ-10-05-04](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-10-05-04)
+
+Jika berhasil dijalankan maka akan diperoleh grafik seperti berikut:
+
+![DQ-10-05-03](https://user-images.githubusercontent.com/111625355/185818211-5d270ccb-1763-4c5d-acc7-f06275dfb6fb.png)
+
+## Case 5: Murah atau mahalkah harga produk brand top 5
+Lakukan analisis untuk top brands di bulan Desember 2019, di bawah ini adalah beberapa hal yang perlu dilakukan. Silakan ditambahkan dengan visualisasi-visualisasi lain yang kira-kira dapat memberikan insight tambahan.
+
+Case 5:
+Gunakan histogram untuk melihat distribusi harga product-product yang ada di top 5 brand tersebut (untuk tiap product_id, ambil median harganya). Bagaimana persebaran harga product-nya? Cenderung banyak yang murah atau yang mahal?
+
+[DQ-10-05-05](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-10-05-05)
+
+Jika berhasil dijalankan maka akan dihasilkan grafik seperti yang ditunjukkan di bawah ini:
+
+![DQ-10-05-04](https://user-images.githubusercontent.com/111625355/185818314-911c12f9-518e-4479-8462-249c5dbfc645.png)
+
+## Case 6a: Korelasi quantity vs GMV
+Lakukan analisis untuk top brands di bulan Desember 2019, di bawah ini adalah beberapa hal yang perlu dilakukan. Silakan ditambahkan dengan visualisasi-visualisasi lain yang kira-kira dapat memberikan insight tambahan.
+
+Case 6a:
+Untuk setiap product_id, cek scatterplot antara quantity dan GMV, apakah ada korelasi? Bagaimana dengan median harga vs quantity? Apakah product yang murah cenderung dibeli lebih banyak?
+
+[DQ-10-05-06](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-10-05-06)
+
+Jika berhasil dijalankan akan menghasilkan grafik seperti yang ditunjukkan di bawah ini:
+
+![DQ-10-05-05](https://user-images.githubusercontent.com/111625355/185818609-ae9e3d4c-0210-4b80-95ab-a9f2c8798d03.png)
+
+
+## Case 6b: Korelasi median harga vs quantity
+Lakukan analisis untuk top brands di bulan Desember 2019, di bawah ini adalah beberapa hal yang perlu dilakukan. Silakan ditambahkan dengan visualisasi-visualisasi lain yang kira-kira dapat memberikan insight tambahan.
+
+Case 6b:
+Untuk setiap product_id, cek scatterplot antara quantity dan GMV sudah kamu lakukan pada Case 6a? Untuk Case 6b ini bagaimanakah dengan median harga vs quantity? Apakah product yang murah cenderung dibeli lebih banyak?
+
+[DQ-10-05-07](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-10-05-07)
+
+Jika berhasil dijalankan akan menghasilkan grafik seperti yang ditunjukkan di bawah ini:
+
+![DQ-10-05-06](https://user-images.githubusercontent.com/111625355/185818717-0d629670-ad32-4526-a561-dc467fe1ee9d.png)
+
+## Penutup/Kesimpulan
+Congratulations! Akhirnya berhasil lagi aku menyelesaikan modul Data Visualization with Python Matplotlib for Beginner - Part 2. Berdasarkan materi-materi yang telah aku pelajari dan praktikkan dalam modul ini, berikut summary materi yang telah kudapatkan pengetahuan (knowledge) dan praktek (skill), diantaranya :
+* membuat multi line-chart 
+* membuat pie chart atau multi bar-chart 
+* membuat grafik distribusi suatu data dengan menggunakan histogram.
+* membuat scatterplot yang dikustomisasi secara langsung untuk menampilkan hasil visualisasi yang menarik dan memberikan insight kepada pembaca. Serta,
+* mengerjakan mini project untuk memvisualisasikan data produk retail berdasarkan pengetahuan (knowledge) dan praktik (skill) yang telah diperoleh pada bab-bab sebelumnya.
+ 
+Keep fighting!
