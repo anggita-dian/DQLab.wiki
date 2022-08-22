@@ -374,6 +374,9 @@ Untuk membuat visualisasi dari data yang telah disediakan silakan mengetikkan ke
 
 Jika dituliskan dengan benar dan kemudian dijalankan dengan  maka diperoleh hasil seperti berikut:
 
+![DQ-08-03-03](https://user-images.githubusercontent.com/111625355/185847001-92da94cb-3614-43c9-897a-acf2faa6ada8.png)
+
+
 ## Solusi Visualisasi Data 2
 Senja membantuku dengan memberi hint untuk mengganti jenis grafik batang menjadi grafik garis. Kenapa? Karena jenis inilah yang paling cocok untuk menggambarkan data produktivitas dari waktu ke waktu.
 
