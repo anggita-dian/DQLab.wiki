@@ -71,35 +71,47 @@ Cobalah untuk check bagaimana contoh data dari dataframe tersebut dengan fungsi 
 ## Statistik Deskriptif dari Data Frame - Part 1
 Statistik deskriptif atau summary dalam Python - Pandas, dapat diperoleh dengan menggunakan fungsi describe(), yaitu:
 
-
-
- 
+![image](https://user-images.githubusercontent.com/111625355/185847932-37eaed8e-176f-49a4-8e00-9ebae8a2056c.png)
 
 Function describe dapat memberikan informasi mengenai nilai rataan, standar deviasi dan IQR (interquartile range).
 
 Ketentuan umum:
-
 Secara umum function describe() akan secara otomatis mengabaikan kolom category dan hanya memberikan summary statistik untuk kolom berjenis numerik.
 Kita perlu menambahkan argument bernama include = "all" untuk mendapatkan summary statistik atau statistik deskriptif dari kolom numerik dan karakter.
 yaitu
+
+![image](https://user-images.githubusercontent.com/111625355/185847970-7ec83348-79bf-4c7b-a41f-00da7ee34851.png)
+
+**Contoh penggunaan describe() di Pandas!**
+Terdapat dataframe Pandas dengan nama nilai_skor_df dengan informasi seperti gambar dibawah:
+
+![image](https://user-images.githubusercontent.com/111625355/185848051-a68f14d1-95d6-4aa0-8304-bb76695352dc.png)
+
+dengan menggunakan fungsi describe pada nilai_skor_df
+
+![image](https://user-images.githubusercontent.com/111625355/185848081-c136cc1b-0e6d-4a01-a617-bccb6f9bc382.png)
+
+menghasilkan
+
+![image](https://user-images.githubusercontent.com/111625355/185848097-ccc827cf-992c-4204-bc5c-74997e974f68.png)
+
+
+## Statistik Deskriptif dari Data Frame - Part 2
+Jika ingin mendapatkan summary statistik dari kolom yang tidak bernilai angka, maka aku dapat menambahkan command include=["object"] pada syntax describe().
+
+
+
+Hasil:
 
 
 
  
 
-Contoh penggunaan describe() di Pandas!
-
-Terdapat dataframe Pandas dengan nama nilai_skor_df dengan informasi seperti gambar dibawah:
+Function describe() dengan include="all" akan memberikan summary statistik dari semua kolom. Contoh penggunaannya:
 
 
 
-dengan menggunakan fungsi describe pada nilai_skor_df
-
-
-
-menghasilkan
-
-
+Hasil:
 
 
 
