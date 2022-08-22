@@ -626,7 +626,7 @@ ps: Aku juga bisa mengubah nilai x sehingga lebih mudah memahami statemen desisi
 
 ![](https://user-images.githubusercontent.com/36031213/162891439-60c94657-2095-4bee-83ff-68762d44ab31.png)
 
-[DQ-07-04-02](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-07-04-02)
+[DQ-01-04-01](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-01-04-01)
 
 ## Python Conditioning for Decision - Part 3
 Dari yang aku pelajari pada bagian awal dari statemen desisi, operator desisi juga dapat digunakan dengan operator logika. Sebagai catatan tambahan, aku juga belajar bahwa aksi dalam sebuah desisi statemen dapat dituliskan desisi statemen tambahan (lainnya) yang dikenal dengan istilah nested if.
@@ -634,20 +634,146 @@ Dari yang aku pelajari pada bagian awal dari statemen desisi, operator desisi ju
 ### Tugas:
 Praktekkan potongan kode berikut dalam live code editor.
 
+![](https://user-images.githubusercontent.com/36031213/162891893-f6748f38-4064-453e-a6ef-fed655ae0f30.png)
 
-Tugas Praktek
+[DQ-01-04-02](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-01-04-02)
+
+## Tugas Praktek
 menghitung tagihan pembayaran karena saat ini prosesnya masih manual.
 
-Tugas:
+### Tugas:
 “Aksara, kantor kita akan merilis penawaran baru terkait jasa pembuatan data warehouse. Bisa tolong kembangkan kalkulatormu untuk menghitung tagihan pembayaran? Soalnya selama ini kita masih manual,” jelas Senja sembari memberikan contoh nota tagihan kantor.
 
 Aku belum mengiyakan karena sedikit ragu. Mengingat sebelumnya aku sempat salah. Tapi dalam hati aku berkata, pasti bisa! Kali ini aku harus mampu membuat kalkulator lebih rumit.
 
 Solusi yang terlintas dalam bayanganku: Kalkulator ini harus dapat menghitung subtotal setiap jasa yang diambil dari kolom harga/ hari dan total hari dari setiap jasa. Ternyata Senja juga memikirkan hal yang sama dengan instruksinya yang sangat membantu.
 
+![](https://user-images.githubusercontent.com/36031213/162892172-4484e316-8979-42fa-a832-ec9bd99dda50.png)
+
+![](https://user-images.githubusercontent.com/36031213/162892226-97ccdc2c-4d71-40aa-a54b-757d3adfa9a2.png)
+
+[DQ-01-04-03](https://github.com/anggita-dian/DQLab/blob/main/DQ-01-04-03)
 
 
+## Tugas Praktek
+Aku menunjukkan potongan kode dan hasil dari kalkulator yang telah aku buat ke Senja yang sudah berhasil menampilkan kalimat:
 
+Selamat pagi, Anda harus membayar tagihan sebesar:
+
+Kulihat kedua alis Senja bertaut, ini pertanda kodeku pasti ada yang keliru. “Kalau kamu hanya memasukkan perintah ‘selamat pagi’ seakan kalau tagihan ini dikirim hanya saat pagi, padahal bisa kapan saja sesuai kebutuhan,” komentar Senja. Begini, jam pengiriman email kantor kita mulai dari 6 pagi sampai 9 malam.
+
+### Tugas:
+Tolong masukkan variabel keterangan waktu tersebut di kodemu. Lalu, diatur dengan detail berikut:
+1. Diatas jam 07 malam adalah salam 'selamat malam'
+2. Diatas jam 05 sore adalah salam 'selamat sore'
+3. Diatas jam 12 siang, adalah 'selamat siang'
+4. dan selain itu 'selamat pagi'
+“Oh, oke. Paham,” sahutku sembari merevisi. Saran yang bagus, kedepannya aku harus berpikir kritis.
+
+![](https://user-images.githubusercontent.com/36031213/162892520-31153318-a51d-4770-aab6-137c188e5033.png)
+
+[DQ-01-04-04](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-01-04-04)
+
+## Python Primitive Loop Control
+Loop Control merupakan salah satu fitur yang mengizinkan penggunanya untuk melakukan serangkaian aksi, selama suatu kondisi yang telah ditetapkan bernilai benar. Dalam Python, terdapat dua bentuk primitif dari loop kontrol (struktur pengulangan), yaitu
+* whileloops
+* forloops
+
+## Python while loops - part1
+Pertama-tama aku mempelajari struktur kontrol while loops menggunakan contoh berikut:
+
+![](https://user-images.githubusercontent.com/36031213/162892777-7be0363f-0146-4773-8763-05de0cc2bb58.png)
+
+![](https://user-images.githubusercontent.com/36031213/162892878-9c0743ea-b679-464f-8dc4-e2e9bea17a95.png)
+
+Dari tugas di atas, aku belajar bahwa statemen while akan terus menjalankan aksi di dalamnya, selama kondisi yang dituliskan di samping kanan statemen while terus terpenuhi. Melalui penambahan nilai i sebagai salah satu aksi dalam statemen while, saat nilai i = 4, kondisi dari statemen while tidak akan terpenuhi dan eksekusi program akan dilanjutkan ke perintah print(total_tagihan).
+
+![](https://user-images.githubusercontent.com/36031213/162893090-62af4a07-25d8-4c21-bcaf-90ddfdbc3e18.png)
+
+[DQ-01-04-05](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-01-04-05)
+
+## Python while loops - part2
+Dalam sebuah struktur kontrol pengulangan, aku dapat menggunakan perintah break untuk keluar dari struktur pengulangan dan perintah continue untuk melanjutkan proses pengulangan berikutnya
+
+![](https://user-images.githubusercontent.com/36031213/162893247-f25d47db-0af0-4c3c-9875-045ab3d9b343.png)
+
+![](https://user-images.githubusercontent.com/36031213/162893298-a8cd66c7-6e76-4158-8876-76c7b4f79ce8.png)
+
+[DQ-01-04-06](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-01-04-06)
+
+
+## Python while loops - part3
+![](https://user-images.githubusercontent.com/36031213/162895232-669a05ee-19a2-4d93-864a-bd16b4f46b33.png)
+
+![](https://user-images.githubusercontent.com/36031213/162895319-d5649f0c-4fb7-451e-9953-9038fc2ffc78.png)
+
+[DQ-01-04-07](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-01-04-07)
+
+
+## Python for loops - Part1
+![](https://user-images.githubusercontent.com/36031213/162895395-14e97ffa-319c-4237-9bd1-f6e33d4ada61.png)
+
+![](https://user-images.githubusercontent.com/36031213/162895451-a9e007de-26b4-47af-a1a7-aa950f93252d.png)
+
+[DQ-01-04-08](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-01-04-08)
+
+
+## Python for loops - Part2
+Serupa dengan struktur pengulangan while, aku juga dapat memanfaatkan statement break dan continue di dalamnya. Aku mencoba potongan kode di bawah menggunakan live code editor untuk penggunaan statement break.
+
+![](https://user-images.githubusercontent.com/36031213/162895597-21f387ac-a542-4b35-8363-80a0cd672282.png)
+
+Setelah dijalankan akan menghasilkan
+
+![](https://user-images.githubusercontent.com/36031213/162895679-2dd73ee4-b25a-423d-bfd1-984b00db19c8.png)
+
+![](https://user-images.githubusercontent.com/36031213/162895792-5a083dcf-d20d-4061-8a93-fc470241d19b.png)
+
+[DQ-01-04-09](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-01-04-09)
+
+## Python for loops - Part3
+Ternyata, aku belajar bahwa ada istilah nested loops, yaitu pengulangan bersarang. Dengan nested loops, aku dapat mengkombinasikan (menambahkan) struktur pengulangan lain di dalamnya. Aku mencoba potongan kode di bawah menggunakan live code editor:
+
+![](https://user-images.githubusercontent.com/36031213/162896212-51d30bcc-1173-4743-b63f-3c94447f095f.png)
+
+![](https://user-images.githubusercontent.com/36031213/162896262-bdea092e-c1d5-4cf9-a29c-2c96d7b471e4.png)
+
+[DQ-01-04-10](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-01-04-10)
+
+
+## Tugas Praktek
+Aku diberi informasi oleh Senja bahwa manajemen cukup puas dengan hasil kalkulator potongan harga dan pajak yang aku kembangkan. Setelahnya, aku diberikan kepercayaan lebih untuk membuat program baru. Dalam program kali ini, aku diminta untuk menghitung total pengeluaran dan pemasukan perusahaan. Senja pun mengingatkan akan ada penghitungan cash flow. Melihat Senja dan tim manajemen memberikan kepercayaan yang besar kepadaku, akupun bersemangat!
+
+### Tugas:
+Program yang akan aku bangun akan mengolah sebuah list yang bernama list_cash_flow. Setiap elemen dari list_cash_flow berisikan pengeluaran (bilangan negatif) dan pemasukan (bilangan positif) pada perusahaan
+
+Dari list_cash_flow ini, aku akan menghitung total_pengeluaran dan total_pemasukan perusahaan.
+
+![](https://user-images.githubusercontent.com/36031213/162896581-5475d952-4c74-40e2-ac88-e8bdf398c578.png)
+
+[DQ-01-04-11](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-01-04-11)
 
 
 # 5. Mini Quiz
+## Pendahuluan
+Berkat dua pekerjaan berturut-turut kemarin, aku sekarang diberi waktu senggang untuk beristirahat alias bereksplorasi sendiri. Senangnya!
+
+Selama ini aku ingin sekali membantu usaha paman karena selama ini pamanku selalu kesulitan mencatat laporan pengeluaran bisnisnya. Kali ini aku sudah tahu caranya!
+
+## Ekspedisi Pamanku
+Aku menyambar ponsel di meja dan membuka pesan singkat dari paman tempo hari yang menjelaskan jika paman harus mengeluarkan uang sebesar 1,5 juta per mobil dalam sehari. Tapi, beliau selalu kebingungan dengan total pengeluaran per bulan karena adanya aturan ganjil-genap yang membuat pengoperasian mobil yang berbeda.
+
+“Kalau begitu, aku akan masukkan variabel jumlah_hari berisi jumlah hari dalam sebulan dan variabel list_plat_nomor berisi seluruh nomor plat mobil milik paman,” gumamku sendiri. Kalau seperti ini paman hanya perlu mengganti variabel jumlah_hari atau modifikasi variabel list_plat_nomor untuk melacak total pengeluaran paman selama sebulan. Ide Cemerlang!
+
+![](https://user-images.githubusercontent.com/36031213/162896951-16b51bf7-ebfc-4964-bc1a-5856968ef305.png)
+
+[DQ-01-05-01](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-01-05-01)
+
+## Hasil Belajarku
+Wah senangnya! Aku telah berhasil menyelesaikan pelajaran Python pertamaku, Python for Data Professional Beginner - Part 1. Dari materi yang telah aku pelajari dan praktekkan, aku telah mempelajari:
+* Alasan Python secara luas digunakan dalam komputasi saintifik, web, ranah data (data domain).
+* Konstruksi dari struktur bahasa pemrograman Python.
+* Teknik mempraktekkan penggunaan tipe data pada Python.
+* Teknik mempraktekkan penggunaan jenis-jenis operator pada Python.
+* Teknik mempraktekkan penggunaan pengkondisian untuk pengambilan keputusan dan perulangan pada Python.
+* Program Python untuk penyelesaian kasus bisnis sederhana.
