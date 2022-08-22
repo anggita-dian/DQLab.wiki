@@ -277,14 +277,87 @@ Apa yang harus ditambahkan di code untuk membuat stacked bar chart?
 
 # 4. Membuat Histogram dan Scatterplot
 
+## Membuat Agregat Data Customer
+“Oke, data ini sudah bisa jadi dasar bagi kami untuk membuat kampanye yang meningkatkan transaksi. Kalau dilihat, ini di Jakarta Barat potensinya lagi baik ya. Tiap bulan growth-nya positif,” ujar seorang bapak dari video call di ponsel Senja.
+
+Dari Senja, kuketahui kalau beliau adalah kepala cabang A yang menerima hasil dataku kemarin.
+
+“Bagaimana dengan customer kita di DKI Jakarta? Apakah ada pola-pola menarik, terutama di Q4 2019?” tanya beliau kembali.
+
+“Untuk itu, coba kita lihat dulu summary untuk tiap customer kita ya, Pak,” sahut Senja sembari memberi instruksi padaku.
+
+Aku pun membuat dataframe baru bernama data_per_customer_dki_q4.
+
+![DQ-10-04-01](https://user-images.githubusercontent.com/111625355/185815640-de5b8dcc-2580-415d-9367-b6b3954169bc.png)
+
+[DQ-10-04-01](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-10-04-01)
+
+Jika dijalankan menghasilkan:
+
+![DQ-10-04-02](https://user-images.githubusercontent.com/111625355/185815685-e24e7ece-456f-41dd-895d-9683aed5dec0.png)
+
+Di sini menggunakan function agg untuk melakukan agregasi data. Data agregat per customer yang diambil yaitu jumlah orders (banyaknya unique order_id), total quantity, dan total GMV.
+
+Lalu didapatkan 711 customers yang bertransaksi di DKI Jakarta pada Q4 2020.
+
+Jika diurutkan dari jumlah order terbanyak, bisa dilihat bahwa customer_id 12748 telah melakukan 29 transaksi dengan jumlah quantity mencapai 557, dan GMV lebih dari 175 Juta! Luar biasa ya. Customer-customer seperti ini harus tetap dijaga agar semakin loyal dengan produk. 
 
 
+## Membuat Histogram - Part 1
+“Dari dataframe baru ini kita bisa melihat persebaran datanya sekaligus untuk masing-masing variabel. Jadi, pakai histogram bukan?” tanyaku.
+
+“Iya, langsung dikerjakan saja, Aksara.”
+
+Aku pun menggunakan function plt.hist dan memasukkan variabel yang ingin dicek. Parameter lain yang bisa ditambahkan yaitu:
+
+* bins: jumlah bin (kelompok nilai) yang diinginkan
+* range: nilai minimum dan maksimum yang ditampilkan
+* orientation: ‘horizontal’ atau ‘vertikal’
+* color: warna bar di histogram
+
+Mulai dari variabel orders, dimulai tanpa parameter apapun.
+
+![DQ-10-04-03](https://user-images.githubusercontent.com/111625355/185816040-f10d5592-ccb1-4372-aeb3-1660a2d39ceb.png)
+
+[DQ-10-04-02](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-10-04-02)
+
+tampilan plot untuk histogram pertama:
+
+![DQ-10-04-04](https://user-images.githubusercontent.com/111625355/185816049-16da3314-d8e4-4559-9eea-124f1cb2700d.png)
+
+Terlihat bahwa datanya terlalu berat ke kiri, hampir semua customer hanya bertransaksi kurang dari 10, maka dari itu perlu set range-nya, misalnya hanya dari 1 sampai 5.
+
+![DQ-10-04-05](https://user-images.githubusercontent.com/111625355/185816055-4b171b8f-595c-4032-87db-b99c0f48a088.png)
+
+tampilan plot untuk histogram kedua:
+
+![DQ-10-04-06](https://user-images.githubusercontent.com/111625355/185816060-2e61246c-f233-40f8-ba61-951b176e6180.png)
 
 
+## Membuat Histogram - Part 2
+Kalau seperti ini, aku bisa membuat histogram untuk quantity juga.
+
+Caranya seperti berikut ini:
+
+![DQ-10-04-07](https://user-images.githubusercontent.com/111625355/185816773-a770415a-484f-43fb-9272-dede3e27e502.png)
+
+[DQ-10-04-03](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-10-04-03)
+
+Jika dijalankan dengan  akan menapilkan histogram berupa:
+
+![DQ-10-04-08](https://user-images.githubusercontent.com/111625355/185816778-0aee30fe-0d51-4fcb-8e8c-845f8a15392d.png)
 
 
+## Membuat Histogram - Part 3
+“Aksara, kalau untuk GMV, agak berbeda. Kamu paham maksud saya?” ujar Senja mengingatkan.
+
+Aku mengangguk. Aku harus menormalisasi ticks label di sumbu-x karena angka yang menunjukkan GMV bisa jadi terlalu panjang. Aku menunjukkanya pada Senja:
 
 
+Jika dijalankan dengan  akan menghasilkan histogram:
+
+
+Ternyata ketiga variabel tersebut memiliki distribusi yang mirip, grafiknya condong ke kiri.
 
 
 
