@@ -427,11 +427,10 @@ Buat variabel baru (e.g. dataset_top5brand_dec) yang berisi data penjualan bulan
 
 ![image](https://user-images.githubusercontent.com/111625355/185817885-5bef9924-24d7-4d64-ae44-86645e664484.png)
 
-Case 2: Multi-line chart daily quantity untuk brand top 5
+## Case 2: Multi-line chart daily quantity untuk brand top 5
 Lakukan analisis untuk top brands di bulan Desember 2019, di bawah ini adalah beberapa hal yang perlu dilakukan. Silakan ditambahkan dengan visualisasi-visualisasi lain yang kira-kira dapat memberikan insight tambahan.
  
-
-## Case 2:
+Case 2:
 Buat visualisasi multi-line chart untuk daily quantity terjualnya, breakdown per brand. Maka, akan terlihat 1 tanggal di mana ada salah satu brand yang mengalami lonjakan (quantity lebih tinggi dari tanggal-tanggal lain). Beri anotasi untuk titik lonjakan tersebut.
 
 [DQ-10-05-02](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-10-05-02)
