@@ -217,6 +217,30 @@ Coba bayangkan bila semua garis pada grafik tersebut memiliki ketebalan dan warn
 
 ## Yuk Bedah Grafik - Part 1
 
+Sebagai mentorku Senja ingin aku bisa mengetahui hal-hal apa saja yang perlu diperbaiki dalam visualisasi data. Ia pun memintaku untuk mengumpulkan contoh-contoh data visual yang pernah dibuat perusahaan untuk dievaluasi dan diperbaiki di kemudian hari.
+Aku pun mulai mengumpulkan sejumlah presentasi, materi promosi, hingga materi iklan yang pernah digarap oleh perusahaan untuk dievaluasi. Terkumpullah sejumlah materi grafik yang perlu dibenahi. Tapi, sebelumnya aku butuh bantuan Senja untuk memberi masukan atas materi-materi ini. 
+“Kalau saya lihat, ini materinya perlu dirombak total. Tampilannya ini bukan saja  membingungkan, tapi juga berpotensi melahirkan asumsi-asumsi yang salah atas datanya.”
+“Aku pikir juga begitu sih, Nja.”
+“Contohnya ini ya, Aksara. Menurut saya, sangat sulit dipahami karena tidak mudah membedakan proporsi jawaban survei berdasarkan persentase jumlahnya. Bahkan, ada porsi gambar yang salah pada jawaban Baik (20%) dan Sangat Baik (22%), di mana potongan jawaban Baik justru tampak lebih besar dibanding Sangat Baik,” komentar Senja untuk salah satu contoh grafik kolom yang dibuat dengan tiga dimensi (lihat Gambar 1).
+
+![image](https://user-images.githubusercontent.com/111625355/185843941-dda6c03f-96ef-4f86-aa6e-08356cca569a.png)
+
+Gambar 1: Hindari penggunaan pie chart tiga dimensi dengan selisih angka kecil antarbagian karena besar tiap bagian bisa meleset.
+
+“Ini karena selisih persentase antarbagian tidak terlalu besar dan pie chart ditampilkan dalam rupa tiga dimensi dengan perspektif yang tidak pas. Kamu paham maksud saya, Aksara? Ini bisa jadi masukan untuk membenahi grafik-grafik lainnya juga,” sahut Senja.
+“Oke, aku paham. Tapi, menurutku sebenarnya tidak masalah jika selisih keduanya kecil. Pesan yang ingin disampaikan adalah sebagian besar responden memiliki pemahaman cukup hingga sangat baik atas pernyataan yang diajukan, Nja,” aku memberanikan diri memberi penilaian.
+Senja tampak mempertimbangkan opiniku. “Maksudmu responden yang menjawab Cukup, Baik, dan Sangat Baik adalah responden dengan kategori yang kamu sebutkan tadi? Jumlahnya memang dominan, 67 persen sih.”
+
+ “Betul, ketiga kategori itulah yang ingin ditonjolkan. Itu menurut pandanganku ya.”
+Setelah lama menimbang-nimbang, tampaknya Senja cukup setuju dengan analisisku.
+  “Baiklah, jika seperti itu, pesannya menjadi lebih jelas. Kamu masih bisa menggunakan pie chart atau diagram donat dengan pewarnaan sesuai kategori tadi. Jangan lupa berikan kesimpulan data pada grafik tersebut untuk memudahkan orang membacanya. Kamu bisa lihat contohnya di Gambar 2, seperti ini.”
+
+![image](https://user-images.githubusercontent.com/111625355/185843977-2e6660fd-82db-4a78-81c0-2f42875e7c5f.png)
+
+Gambar 2: Diagram donat yang dilengkapi kesimpulan data dengan cara mengelompokkan kategori yang dianggap sama.
+
+## Yuk Bedah Grafik - Part 2
+
 # 3. Mini project
 
 
