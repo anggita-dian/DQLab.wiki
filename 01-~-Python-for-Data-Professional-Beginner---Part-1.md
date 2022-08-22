@@ -444,9 +444,13 @@ Operator assignment digunakan untuk mendeklarasikan nilai secara langsung ke sua
 
 ## Quiz
 Berdasarkan kode berikut:
+
 > bil1 = 5
+> 
 > bil2 = bil1 // 2
+> 
 > print(bil2)
+
 Jika dijalankan berapakah hasilnya?
 * 1
 * 1.5
@@ -456,10 +460,15 @@ Jika dijalankan berapakah hasilnya?
 
 ## Quiz
 Berdasarkan kode berikut:
+
 > bil1 = 5
+> 
 > bil2 = bil1 % 2
+> 
 > bil1 *= bil2
+> 
 > print(bil1)
+
 Jika dijalankan berapakah hasilnya?
 * 0
 * 1
@@ -480,9 +489,13 @@ Operator logical digunakan untuk menggabungkan beberapa nilai kebenaran atas sua
 
 ## Quiz
 Lengkapilah program Python berikut agar menghasilkan output True:
+
 > bil1 = 5
+> 
 > bil2 = ___
+> 
 > print(bil2 > bil1 and bil2 < 15)
+
 * 0
 * 1
 * **5**
@@ -492,10 +505,15 @@ Lengkapilah program Python berikut agar menghasilkan output True:
 
 ## Quiz
 Lengkapilah program Python berikut agar menghasilkan output False:
+
 > bil1 = 5
+> 
 > bil2 = bil1 // 2
+> 
 > hasil = ___ 
+> 
 > print(hasil)
+
 * bil1 == 1 or bil1 > bil2
 * bil1 >= 5 and bil2 == 2
 * bil1 != 5 or bil2 != 5
@@ -559,8 +577,11 @@ Dari contoh di atas, meskipun operator perkalian (*) memiliki nilai prioritas ya
 
 ## Quiz
 Untuk kode di bawah ini, Python akan menampilkan pesan:
+
 > bilangan = (5 % 3 ** 2) + (3 + 2 * 2) * (4 - 2) 
+> 
 > print(bilangan)
+
 JAWABAN
 * 28
 * 26
