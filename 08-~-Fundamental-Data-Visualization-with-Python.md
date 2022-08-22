@@ -240,7 +240,171 @@ Setelah lama menimbang-nimbang, tampaknya Senja cukup setuju dengan analisisku.
 Gambar 2: Diagram donat yang dilengkapi kesimpulan data dengan cara mengelompokkan kategori yang dianggap sama.
 
 ## Yuk Bedah Grafik - Part 2
+“Aksara, satu lagi, saya punya tips lain tentang bagaimana memilih warna, bentuk, dan elemen visual untuk presentasi data. Coba lihat perbandingan contoh grafik di layar.”
+Aku menarik bangku mendekati Senja.  
+ “Wah, ini jadi sangat jelas sekali. Aku jadi paham kenapa selama ini sering gagal menampilkan data. Sayang banget pas sekolah dulu hal ini enggak ada saat pelajaran matematika atau statistik,” ungkapku.
+“Memang jarang dipelajari di sekolah atau kuliah. Soalnya bukan ranahnya ilmu pasti seperti matematika. Ini lebih kepada soal "rasa" dan persepsi. Dan, tiap orang bisa berbeda-beda menilainya. Tapi setidaknya ini bisa jadi referensi yang membantu.”
+“Bagaimana gambar tadi bisa menjelaskan rasa dan persepsi, Nja?”
+
+![image](https://user-images.githubusercontent.com/111625355/185844226-e7ecf130-a2e3-40d0-9200-8408526f5e79.png)
+
+“Mudah saja. Untuk gambar teratas, sudah jelas bahwa perbedaan warna yang sangat kontras akan membantu mata membedakan setiap bagian. Ada mata yang dengan mudah membedakan perbedaan tipis seperti petak-petak di bagian kiri. Tetapi bagi sebagian orang, warna yang tidak pekat itu akan dianggap sama saja. Tipis sekali bedanya.”
+“Kalau gambar yang di tengah?” tanyaku antusias.
+
+![image](https://user-images.githubusercontent.com/111625355/185844265-09a23550-ee7f-45c3-ba4c-8a27c91174a6.png)
+
+ “Gambar di tengah juga sama, tetapi kali ini lebih kepada problem membaca posisi. Lihat, ada sejumlah titik yang hampir segaris, agak sulit membedakan mana yang lebih tinggi dan rendah.”
+ “Oh, begitu. Oke, aku akhirnya baru bisa membedakan perbedaan tinggi masing-masing titik pada gambar di sebelah kanan. Garis tipis di belakang titik sangat membantu menentukan batasnya.”
+
+![image](https://user-images.githubusercontent.com/111625355/185844362-19259a3d-15aa-476b-b066-2e839360e046.png)
+
+ “Satu lagi yang harus kamu perhatikan, Aksara. Kesalahan seperti gambar terbawah di bagian kiri sering terjadi. Alih-alih membuat lebih dinamis, tampilan visual berbentuk grafik balon ini justru bikin sulit membedakan lingkaran terbesar dan terkecil. Selisihnya amat kecil sehingga tampak sama, bukan?”
+Aku ikut menyimak gambar yang ditunjuk Senja.
+  “Ya, tetapi yang bagian kanan pun sama sulitnya membedakan tinggi kolom pertama dan terakhir. Bukan begitu, Nja?”
+  “Kamu benar. Tetapi sudah jauh lebih baik dibanding yang kiri. Kalau mau lebih sempurna, tinggal tambahkan garis tipis sebagai pemandu seperti gambar tengah, atau berikan saja label data di masing-masing kolom.”
+“Tampaknya ini akan jadi diskusi yang menarik,” batinku sambil menyimak kembali gambar-gambar tersebut.
+
+## Bekerja dengan tabel
+“Aksara, menggunakan tabel memang cara paling simpel untuk menyajikan data berupa angka berderet. Selain pengerjaannya yang sangat singkat, data tabular juga memungkinkan untuk menampung banyak kategori dalam satu tampilan sederhana. Ada beberapa contoh tabel yang mau saya perlihatkan padamu,” ujar Senja lagi.
+Aku mengernyitkan dahi. “Maksudnya?”
+“Coba kamu lihat tabel ini (lihat Gambar 1 dan Gambar 2). Data disusun dalam urutan horizontal dan vertikal. Angka-angka diletakkan sesuai dengan matriks hari (vertikal) dan jam (horizontal). Pesan apa yang ingin ditonjolkan dari tabel itu? Tidak jelas. Coba perhatikan baik-baik, bagaimana cara membaca tabel ini? Apakah angkanya perlu dibaca dari kiri ke kanan sesuai hari, ataukah dari atas ke bawah sesuai jam transaksi?”
+
+![image](https://user-images.githubusercontent.com/111625355/185844495-af359e56-43aa-436b-abc8-7c05ae52189a.png)
+
+Gambar 1: Data yang ditampilkan dalam tabel tanpa dekorasi warna diasumsikan dibaca secara horizontal dari kiri ke kanan.
+
+  “Ah, betul juga. Tetapi, bukankah itu memberi kebebasan kepada audiens untuk memilih cara membaca data ini, Nja?” tanyaku berusaha kritis dalam membaca visual data.
+“Di situ letak  masalahnya. Tabel ini tidak mengarahkan pembaca pada satu kesimpulan ataupun pesan yang ingin disampaikan berdasarkan data tersebut.”
+“Kalau kasusnya seperti itu, apakah ada saran bagaimana cara memperbaikinya? Adakah kesimpulan yang ingin ditarik dari data ini?”
+“Saran saya, bikin tabel yang membuat pembaca tabel ini mudah mencari hari dan jam berapa terjadi transaksi tertinggi dan terendah. Kalau memakai sudut pandang klien, saya pasti memerlukan itu untuk memetakan jam-jam efektif untuk melayani transaksi tersebut.”
+Dari percakapan di atas, permasalahan utama adalah bagaimana cara membaca tabel tersebut. Jika audiens ingin mencari pada hari apa performa tertinggi, audiens harus menyusuri tabel dari atas ke bawah. Jika ingin mencari jam terbaik, pembaca harus membaca dari kiri ke kanan berulang-ulang.
+Pesan dari Senja tadi sangat jelas, ia menginginkan ada pemetaan atas tabel untuk menentukan nilai tertinggi hingga terendah pada tabel tersebut. Ini artinya aku harus membuatnya lebih sederhana, menarik, dan mudah dicerna.
+
+![image](https://user-images.githubusercontent.com/111625355/185844607-8ae958aa-9171-47a8-a71b-7e17e2097be5.png)
+
+Gambar 2: Data yang ditampilkan dalam tabel tanpa dekorasi warna diasumsikan dibaca secara vertikal dari atas ke bawah.
+
+“Senja, aku akan bikin  tiga alternatif tabel (lihat Gambar 3). Untuk dua tabel pertama, aku hanya menambahkan warna latar belakang pada baris ataupun kolom untuk memudahkan audiens bagaimana cara membaca tabel. Alternatif ketiga, aku  membuat heatmap untuk memperlihatkan petak mana yang menunjukkan performa tertinggi dan terendah. Bagaimana menurutmu?” tanyaku memastikan.
+“Nah, ini jauh lebih memudahkan saya membaca tabel. Dua alternatif pertama membantu saya cara membaca data, dari kiri ke kanan atau atas ke bawah. Tetapi saya pilih yang ketiga, heatmap, karena saya ingin mencari bagian mana yang menunjukkan nilai tertinggi dan terendah. Kamu memilih warna yang benar, di mana merah menggambarkan angka rendah yang menunjukkan penurunan performa. Adapun hijau untuk nilai dengan performa tinggi. Saya langsung bisa menyimpulkan bahwa angka transaksi tertinggi berada pada awal pekan dan sekitar waktu istirahat makan siang. Sangat simpel. Saya suka. Good job, Aksara!”
+
+![image](https://user-images.githubusercontent.com/111625355/185844683-0f451e7a-d2b0-42bd-ae7b-c30025a92e33.png)
+
+Gambar 3: Data ditampilkan dengan dekorasi warna yang menuntun mata membaca arah data dan pesan yang disampaikan.
 
 # 3. Mini project
+## Visualisasi Data 1
+Terdapat sejumlah data tentang karyawan di perusahaan A. Lalu aku diminta untuk mempresentasikan sebagian data itu kepada pimpinan. Salah satu data yang hendak ditampilkan adalah jumlah karyawan berdasarkan jenis kelamin dalam kelompok usia tertentu. Pimpinan perusahaan ingin melihat postur jumlah karyawan laki-laki dan perempuan berdasarkan rentang usia mereka.
 
+Aku pun diminta menampilkan grafik yang simpel, tetapi padat informasi. Grafik itu membandingkan banyaknya jumlah karyawan laki-laki dan perempuan dalam setiap kelompok umur yang sama.
+Tantangannya adalah, grafik tersebut harus menunjukkan postur jumlah karyawan berdasarkan jenis kelamin dan rentang usianya sekaligus.
+Dengan menggunakan Microsoft Excel, tentunya aku bisa dengan mudah membuat grafik seperti pada Gambar 1. Sayangnya, grafik ini boros tempat karena banyaknya kategori rentang usia membuatnya melebar. Ukuran huruf untuk keterangan pada masing-masing sumbu pun menjadi kecil dan kurang terbaca.
+
+![image](https://user-images.githubusercontent.com/111625355/185844828-690c431b-f32d-4098-8ff7-600561c4bad5.png)
+
+Gambar 1: Grafik perbandingan jumlah karyawan laki-laki dan perempuan berdasarkan rentang usia.
+
+Selain itu, pembaca sulit melihat postur jumlah karyawan berdasarkan jenis kelamin karena jarak antarkolom jenis kelamin yang sama tampak berjauhan.
+Bagaimana caraku mengubah grafik ini menjadi lebih ringkas dan mudah terbaca?
+
+Target
+1. Grafik yang lebih simpel dan hemat ruang.
+2. Komparasi jumlah karyawan laki-laki dan perempuan berdasarkan rentang usia.
+
+Berikut adalah data karyawan di perusahaan A.
+
+![image](https://user-images.githubusercontent.com/111625355/185844909-72ec4c7a-b646-4208-86ed-5eb9c77c1059.png)
+
+Dengan menggunakan data karyawan di atas, aku bisa mengerjakan dengan menggunakan aplikasi Google spreadsheet, Excel, LibreOffice atau OpenOffice untuk memplotkan data ini, tentunya di laptop/komputer ku nantinya. 
+
+Akan tetapi kali ini aku akan melakukannya dengan menggunakan Matplotlib (salah satu library plotting di Python). Aku pun tidak khawatir karena aku hanya akan diminta mengetikkan ulang kode yang telah diberikan.
+
+## Visualisasi - Part 1: Matplotlib
+Untuk membuat visualisasi dari data yang telah disediakan silakan diketikkan kembali kode berikut di code editor 
+
+![DQ-08-03-02](https://user-images.githubusercontent.com/111625355/185845734-69ea4fe1-ff10-4f67-9596-06ebc894bbda.png)
+
+[DQ-08-03-01](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-08-03-01)
+
+Jika dituliskan dengan benar dan kemudian dijalankan, maka diperoleh hasil seperti berikut
+
+![DQ-08-03-01](https://user-images.githubusercontent.com/111625355/185845532-423705a3-363f-452a-8992-ee3d54215c62.png)
+
+## Solusi Visualisasi Data 1
+Grafik kolom kurang cocok untuk menampilkan banyak kategori, dalam hal ini adalah rentang usia karyawan. Ada tujuh kelompok usia dalam tabel data, masing-masing memiliki keterangan sebanyak 11 karakter (huruf). Jika keterangan ini dijejer pada sumbu X, akan melebar dan makan tempat, bukan?
+
+Pilihan yang lebih baik adalah menggunakan dua bar chart yang disusun menjadi piramida. Jenis grafik ini dapat menempatkan batang-batang grafik menjadi lebih berdekatan sehingga menghemat ruang tampilan. Dengan ukuran gambar yang sama seperti grafik sebelumnya, dimungkinkan juga untuk memilih ukuran huruf lebih besar dan lebih terbaca.
+
+Sebagai catatan, ada trik khusus jika ingin membuatnya di Excel. Pada contoh ini, grafik tersebut sebetulnya terdiri dari dua grafik terpisah, masing-masing untuk laki-laki dan perempuan. Khusus untuk grafik laki-laki, hanya perlu mengubah nilai pada sumbu X menjadi terbaca dari kanan ke kiri (reverse order). Selain itu dapat juga mengubahnya pada jendela Format Data Series dalam Excel.
+
+![image](https://user-images.githubusercontent.com/111625355/185845799-eed70d4a-9929-4ad6-89ce-97ea09508c1b.png)
+
+Gambar: Hasil akhir dari perbaikan grafik untuk Praktik Visualisasi Data 1.
+
+## Visualisasi Data 2
+Pimpinan perusahaan merasa kesal karena setiap kali rapat, analis data mempresentasikan data report yang bertele-tele. Selain itu, ia selalu meragukan kesahihan kesimpulan dalam laporan itu karena analisis tidak dilakukan secara detail.
+Ketika analis data itu memberikan data lebih detail, pimpinan perusahaan semakin kesal karena yang ditampilkan adalah data mentah yang masih sangat kotor dan harus ia simpulkan sendiri.
+Pimpinan tersebut juga berkali-kali bertanya tentang data, yang disajikan dalam bentuk grafik tiga dimensi atau grafik yang penuh dengan label data dengan garis dan blok warna-warni yang mencolok mata.
+
+Kali ini aku mendapat tugas dari Senja untuk memperbaiki laporan dari contoh kasus tersebut. Tujuannya menyajikan visualisasi data yang enak dilihat, alur narasinya tepat, dan kesimpulannya benar.
+Tugasnya mencari karyawan dengan tren produktivitas paling baik selama satu tahun lalu untuk mendapatkan reward sebagai best employee.
+Masalahnya aku masih hanya bisa menggunakan Microsoft Excel dan PowerPoint untuk membuat presentasi laporan. Aku terbiasa menggunakan desain template dari kedua aplikasi itu. Yang aku tahu hanyalah jenis-jenis grafik bawaan yang disediakan pada aplikasi tersebut, contohnya seperti Gambar 1.
+
+![image](https://user-images.githubusercontent.com/111625355/185845998-734a896b-f471-4ce8-b33a-b7d7b07f6369.png)
+
+Gambar 1: Grafik Jumlah Produksi Per Karyawan.
+
+Tujuan
+1. Memilih jenis grafik yang benar
+2. Menyederhanakan tampilan grafik
+3. Memilah dan menonjolkan informasi yang diperlukan
+ 
+Berikut adalah data karyawan di perusahaan:
+
+![image](https://user-images.githubusercontent.com/111625355/185846035-b7ab77c7-9916-4d2f-984f-c3d878deacc1.png)
+
+Dengan menggunakan data karyawan di atas, aku dapat mengerjakan dengan menggunakan aplikasi Google spreadsheet, Excel, LibreOffice atau OpenOffice untuk memplotkan data ini, tentunya di laptop/komputer kamu nantinya. 
+Akan tetapi kali ini aku akan melakukannya dengan menggunakan Matplotlib (salah satu library plotting di Python). Tapi, aku tidak merasa khawatir karena akan ada panduan untuk mengetikkan ulang kode yang telah diberikan.
+
+## Visualisasi - Part 2: Matplotlib
+Untuk membuat visualisasi dari data yang telah disediakan silakan mengetikkan kembali kode berikut di code editor:
+
+![DQ-08-03-04](https://user-images.githubusercontent.com/111625355/185846472-c2a00068-2391-483e-83ff-dffa7499ff0a.png)
+
+[DQ-08-03-02](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-08-03-02)
+
+Jika dituliskan dengan benar dan kemudian dijalankan dengan  maka diperoleh hasil seperti berikut:
+
+## Solusi Visualisasi Data 2
+Senja membantuku dengan memberi hint untuk mengganti jenis grafik batang menjadi grafik garis. Kenapa? Karena jenis inilah yang paling cocok untuk menggambarkan data produktivitas dari waktu ke waktu.
+
+Agar desainnya lebih simpel dan mudah dipahami, Senja juga menyarankan agar aku menyederhanakan tampilan grafik tersebut dengan langkah-langkah berikut ini (atau lihat Gambar 1 terkait proses perubahannya):
+1. Memilih jenis grafik garis (line chart). Jenis grafik ini cocok untuk menampilkan perubahan nilai variabel dari waktu ke waktu dengan elemen yang lebih sederhana dibanding grafik batang horizontal.
+2. Menghilangkan garis tepi grafik. Menghilangkan garis tepi akan memberi kesan ruang grafik yang luas.
+3. Menghilangkan grid line/area. Jika yang ditonjolkan adalah pola garis naik-turun grafik, grid line dapat disamarkan atau dihilangkan sama sekali. Jika tidak, area grafik akan penuh oleh garis saling silang.
+4. Menghapus label data dan marker. Terlalu banyak label data justru akan membuat tampilan grafik menjadi penuh dan terkesan berantakan. Tentu saja boleh menghilangkan seluruhnya atau tampilkan label data pada titik-titik tertentu saja. Hanya saja jangan lupa hindari penggunaan warna pekat pada label data, kecuali bila nilai data itu menjadi sorotan utama.
+5. Menyederhanakan keterangan sumbu X dan Y. Jika sumbu XY memuat angka ribuan atau lebih, ringkaslah angka itu dengan menyederhanakan nilai angka pada setiap sumbu. Jangan lupa memunculkan satuan angka pada sumbu tersebut.
+6. Mengatur legenda, judul, subjudul, keterangan. Diperlukan permainan tipografi dan penempatan teks yang tepat. Judul haruslah berukuran paling besar dan warna pekat. Ukuran huruf dan warna untuk elemen lain diatur lebih kecil dan lebih tipis. Lekatkan legenda dengan elemen grafik (dalam hal ini garis-garis grafik) untuk memudahkan pembaca mencari keterangan atas grafik tersebut.
+7. Mengganti warna, tebal garis. Tidak ada patokan khusus mengenai jumlah warna dan ukuran garis. Namun, pastikan bahwa elemen yang paling menonjol diberi warna lebih pekat dari elemen lain.
+
+Desain ini dipilih karena tujuannya adalah mencari satu karyawan yang memiliki produktivitas tertinggi. Produktivitas itu dapat terlihat dari tren kenaikan jumlah produksi dari awal hingga akhir tahun. Bisa pula terlihat dari rata-rata jumlah produksi.
+
+Setelah satu karyawan terbaik terpilih, grafik untuk karyawan lain dapat disamarkan dengan warna lebih tipis, demikian pula tebal garisnya.
+Bagaimana dengan zero baseline yang tidak dimulai dari angka nol? Di sinilah fleksibilitas grafik garis dibandingkan dengan grafik batang. Dengan grafik batang, garis dasar nol pada sumbu X wajib digunakan. Dalam contoh ini, nilai minimum sumbu Y dimulai dengan angka 10 (ribuan) dan garis sumbu X dihilangkan karena garis tersebut sering diasumsikan sebagai garis nol.
+
+![image](https://user-images.githubusercontent.com/111625355/185846791-7e2eba89-e874-4d4f-b743-67dec1687439.png)
+
+## Hasil Belajarku :)
+Akhirnya, modul Introduction to Data Visualization telah ku selesaikan dengan baik. Berdasarkan materi-materi yang telah ku pelajari dan pahami serta praktekkan dalam modul ini, aku telah mendapatkan pengetahuan (knowledge) dan praktek (skill) yang diantaranya:
+
+1. Mengenal visualisasi data
+2. Urgensi visualisasi data
+3. Visualisasi eksploratif versus naratif
+4. Memetakan tujuan visualisasi data
+5. Proses visualisasi data
+6. Mengenal jenis grafik dan karakternya
+7. Panduan singkat memilih grafik
+8. Karakter visual suatu grafik
+9. Bedah grafik
+
+Semangat!
 
