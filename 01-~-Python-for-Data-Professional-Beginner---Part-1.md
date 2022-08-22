@@ -354,3 +354,31 @@ Tipe data mapping dapat digunakan untuk memetakan sebuah nilai ke nilai lainnya.
 `"kunci" : "nilai"`
 
 Hal inilah yang membedakan tipe data mapping dengan tipe data set. Untuk lebih memperjelas tipe data mapping, aku mempelajari potongan kode berikut:
+
+![](https://user-images.githubusercontent.com/36031213/162886820-e2b2ad6b-e9bb-46f8-befb-63330c47ef4e.png)
+
+Potongan kode di atas adalah contoh pendeklarasian dari tipe data dictionary. Kemudian, bagaimana dengan cara mengakses informasi dari tipe data ini?
+
+![](https://user-images.githubusercontent.com/36031213/162886889-559f930c-04b0-4936-af85-67bc6942e983.png)
+
+Dengan mencoba potongan code ini pada live code editor, maka aku akan mendapatkan output:
+
+![](https://user-images.githubusercontent.com/36031213/162886940-c78aedbf-dd08-43a7-9c09-0ccc96b3890e.png)
+
+Untuk mengakses elemen dari sebuah dictionary, aku hanya perlu menspesifikasikan kata kunci yang terdapat dalam dictionary tersebut. 
+
+### Tugas: 
+Menggunakan tipe data mapping, aku diminta Senja untuk menampilkan nama & pekerjaan John Doe, seorang Programmer.
+
+> `person = {'nama':'John Doe','pekerjaan':'Programmer'}`
+> 
+> `print(person['nama'])`
+> 
+> `print(person['pekerjaan'])`
+
+![](https://user-images.githubusercontent.com/36031213/162887062-1c4f8314-22ae-4643-aff3-9ba43050094a.png)
+
+
+
+
+
