@@ -520,32 +520,40 @@ Tugas: Aku mempraktekkan potongan kode berikut dalam live code editor:
 
 # 5. Mini Quiz
 
+## Pendahuluan
+Pada _mini_project dalam modul "Basic Python for Data Professional Beginner - Part 2", aku akan diuji oleh Senja cara memprediksi harga rumah di Tangerang berdasarkan luas tanah, luas bangunan, serta kedekatan lokasi dengan pusat kota.
 
+Data yang tersedia dalam format teks harus dibaca terlebih dahulu dan kemudian mengubahnya ke dalam list of dict. Data yang berupa list of dict ini akan digunakan untuk memprediksi harga rumah di Tangerang
 
+## Harga Rumah di Tangerang
+“Terima kasih, Aksara! Akhirnya kelar juga pekerjaan kemarin. Masih semangat, kan? Belum kapok kalau ada proyek baru datang lagi? Hahaha,” goda Senja.
 
+“Asalkan ada bonus, maju terus,” candaku.
 
+“Oke, kali ini serius. Kita diminta untuk mengembangkan model prediksi harga rumah di di Tangerang berdasarkan luas tanah, luas bangunan serta kedekatan lokasi dengan pusat kota. Untuk mengembangkan model prediksi ini, saya telah mengumpulkan beberapa data yang diperlukan. Coba kamu lihat,” jelas Senja.
 
+![](https://user-images.githubusercontent.com/36031213/162923285-05279426-5da3-48f6-a6bf-c2c4c482d4d1.png)
 
+“Berarti aku akan memprediksi harga rumah ini berdasarkan kemiripan atribut dari data yang telah ada ini?” tanyaku memastikan. Senja mengangguk.
 
+Aku pun segera menempatkan data tersebut ke dalam file harga_rumah.txt seperti berikut ini:
 
+![](https://user-images.githubusercontent.com/36031213/162923399-f112f5e6-348d-43ec-889b-673b9798d326.png)
 
+![](https://user-images.githubusercontent.com/36031213/162923481-2afacaca-e5ab-48f4-993e-96480f505321.png)
 
+![](https://user-images.githubusercontent.com/36031213/162923579-e34a84d9-af6a-46cd-a8d2-8e06cbfc44e6.png)
 
+![](https://user-images.githubusercontent.com/36031213/162923826-febac70a-546c-4615-971a-e34b79fea783.png)
 
+![](https://user-images.githubusercontent.com/36031213/162924625-1cf58b58-b7ef-447f-a85d-66f03e22baaf.png)
 
+[DQ-02-05-01](https://github.com/anggita-dian/DQLab/blob/DQLab/DQ-02-05-01)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## Hasil Belajarku
+Tidak terasa, aku berhasil menyelesaikan modul Python for Data Professional Beginner - Part 2. Dari materi yang telah aku pelajari dan praktekkan dalam module ini, aku telah mampu:
+* Memahami & mempraktikkan penggunaan collection manipulations (list, tuple, set dan dictionary) pada Python.
+* Memahami & mempraktikkan penggunaan string manipulation pada Python.
+* Memahami & mempraktikkan pembuatan fungsi yang didefinisikan sendiri untuk kebutuhan tertentu dengan menggunakan Python.
+* Memahami & mempraktikkan cara membaca data dari file menggunakan Python
+* Mengerjakan latihan dalam membuat program Python untuk penyelesaian kasus bisnis sederhana.
